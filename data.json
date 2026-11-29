@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T18:36:58.093028+00:00",
+  "generated_at": "2026-11-29T18:57:43.015584+00:00",
   "current_week": 12,
   "standings": [
     {
@@ -124,6 +124,18 @@
     }
   ],
   "transactions": [
+    {
+      "date": "2026-11-29T13:25:05.042000+00:00",
+      "owner": "Jonathan Lee",
+      "action": "FA ADDED",
+      "player": "Player(Dominic Zvada)"
+    },
+    {
+      "date": "2026-11-29T13:25:05.042000+00:00",
+      "owner": "Jonathan Lee",
+      "action": "DROPPED",
+      "player": "Player(Andre Szmyt)"
+    },
     {
       "date": "2026-11-27T22:22:03.695000+00:00",
       "owner": "Jonathan Lee",
@@ -615,12 +627,6 @@
       "owner": "Ryan Cunningham",
       "action": "FA ADDED",
       "player": "Player(Bears D/ST)"
-    },
-    {
-      "date": "2026-11-18T09:22:44.989000+00:00",
-      "owner": "Chris Dietz",
-      "action": "WAIVER ADDED",
-      "player": "Player(Cameron Dicker)"
     }
   ],
   "weekly_scores": [
@@ -1279,43 +1285,43 @@
         {
           "home_team_id": 8,
           "home_owner": "Bobby Lupo",
-          "home_score": 51.4,
+          "home_score": 94.3,
           "away_team_id": 7,
           "away_owner": "Daniel Jimenez",
-          "away_score": 19.5,
+          "away_score": 31.6,
           "type": "regular"
         },
         {
           "home_team_id": 3,
           "home_owner": "Chris Dietz",
-          "home_score": 36.0,
+          "home_score": 42.2,
           "away_team_id": 13,
           "away_owner": "Hanew Alhayek",
-          "away_score": 119.2,
+          "away_score": 124.2,
           "type": "regular"
         },
         {
           "home_team_id": 6,
           "home_owner": "Nicholas Gargiulo & Kevin Crown",
-          "home_score": 31.1,
+          "home_score": 63.9,
           "away_team_id": 14,
           "away_owner": "Al Rucc",
-          "away_score": 28.9,
+          "away_score": 40.9,
           "type": "regular"
         },
         {
           "home_team_id": 2,
           "home_owner": "Dan Marinos",
-          "home_score": 55.5,
+          "home_score": 57.2,
           "away_team_id": 9,
           "away_owner": "Jonathan Lee",
-          "away_score": 57.9,
+          "away_score": 77.9,
           "type": "regular"
         },
         {
           "home_team_id": 1,
           "home_owner": "Ryan Cunningham",
-          "home_score": 55.5,
+          "home_score": 72.0,
           "away_team_id": 10,
           "away_owner": "Dom Belli",
           "away_score": 94.1,
@@ -1324,10 +1330,10 @@
         {
           "home_team_id": 12,
           "home_owner": "Justin Eveland",
-          "home_score": 18.8,
+          "home_score": 35.6,
           "away_team_id": 5,
           "away_owner": "ryan grzymala",
-          "away_score": 49.6,
+          "away_score": 87.0,
           "type": "regular"
         }
       ]
