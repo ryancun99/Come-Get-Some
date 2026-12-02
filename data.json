@@ -1,129 +1,237 @@
 {
-  "generated_at": "2026-11-30T23:51:19.791634+00:00",
-  "current_week": 12,
+  "generated_at": "2026-12-02T08:23:29.486142+00:00",
+  "current_week": 13,
   "standings": [
     {
       "team_id": 13,
       "owner": "Hanew Alhayek",
       "espn_team_name": "Nud Reaper",
-      "wins": 7,
+      "wins": 8,
       "losses": 4,
       "ties": 0,
-      "pf": 1451.2,
-      "pa": 1381.2
+      "pf": 1615.7,
+      "pa": 1513.3
+    },
+    {
+      "team_id": 14,
+      "owner": "Al Rucc",
+      "espn_team_name": "This League Sucks Really Bad",
+      "wins": 7,
+      "losses": 5,
+      "ties": 0,
+      "pf": 1572.1,
+      "pa": 1381.9
+    },
+    {
+      "team_id": 5,
+      "owner": "ryan grzymala",
+      "espn_team_name": "Federal Burrow of Investigation",
+      "wins": 7,
+      "losses": 5,
+      "ties": 0,
+      "pf": 1554.7,
+      "pa": 1457.6
+    },
+    {
+      "team_id": 1,
+      "owner": "Ryan Cunningham",
+      "espn_team_name": "Jerry's World",
+      "wins": 7,
+      "losses": 5,
+      "ties": 0,
+      "pf": 1550.8,
+      "pa": 1500.9
     },
     {
       "team_id": 10,
       "owner": "Dom Belli",
       "espn_team_name": "Shoulder Biters",
       "wins": 7,
-      "losses": 4,
+      "losses": 5,
       "ties": 0,
-      "pf": 1394.1,
-      "pa": 1363.3
+      "pf": 1521.3,
+      "pa": 1492.3
     },
     {
       "team_id": 7,
       "owner": "Daniel Jimenez",
       "espn_team_name": "Robbing downs ",
       "wins": 7,
-      "losses": 4,
-      "ties": 0,
-      "pf": 1381.9,
-      "pa": 1279.1
-    },
-    {
-      "team_id": 14,
-      "owner": "Al Rucc",
-      "espn_team_name": "This League Sucks Really Bad",
-      "wins": 6,
       "losses": 5,
       "ties": 0,
-      "pf": 1456.9,
-      "pa": 1292.5
-    },
-    {
-      "team_id": 5,
-      "owner": "ryan grzymala",
-      "espn_team_name": "Federal Burrow of Investigation",
-      "wins": 6,
-      "losses": 5,
-      "ties": 0,
-      "pf": 1430.1,
-      "pa": 1348.5
-    },
-    {
-      "team_id": 1,
-      "owner": "Ryan Cunningham",
-      "espn_team_name": "Jerry's World",
-      "wins": 6,
-      "losses": 5,
-      "ties": 0,
-      "pf": 1421.7,
-      "pa": 1373.7
+      "pf": 1513.1,
+      "pa": 1466.2
     },
     {
       "team_id": 3,
       "owner": "Chris Dietz",
       "espn_team_name": "Florham Park Dietz",
       "wins": 6,
-      "losses": 5,
+      "losses": 6,
       "ties": 0,
-      "pf": 1388.9,
-      "pa": 1348.2
+      "pf": 1521.0,
+      "pa": 1512.7
     },
     {
       "team_id": 9,
       "owner": "Jonathan Lee",
       "espn_team_name": "Amon-Ra Ra Rasputin",
       "wins": 6,
-      "losses": 5,
+      "losses": 6,
       "ties": 0,
-      "pf": 1382.3,
-      "pa": 1408.9
+      "pf": 1498.3,
+      "pa": 1546.1
+    },
+    {
+      "team_id": 2,
+      "owner": "Dan Marinos",
+      "espn_team_name": "Nice Tets",
+      "wins": 6,
+      "losses": 6,
+      "ties": 0,
+      "pf": 1384.8,
+      "pa": 1462.0
     },
     {
       "team_id": 12,
       "owner": "Justin Eveland",
       "espn_team_name": "I Like It Sloppy",
       "wins": 5,
-      "losses": 6,
+      "losses": 7,
       "ties": 0,
-      "pf": 1351.5,
-      "pa": 1301.3
-    },
-    {
-      "team_id": 2,
-      "owner": "Dan Marinos",
-      "espn_team_name": "Nice Tets",
-      "wins": 5,
-      "losses": 6,
-      "ties": 0,
-      "pf": 1247.6,
-      "pa": 1346.0
+      "pf": 1460.6,
+      "pa": 1425.9
     },
     {
       "team_id": 6,
       "owner": "Nicholas Gargiulo & Kevin Crown",
       "espn_team_name": "Hammer",
       "wins": 4,
-      "losses": 7,
+      "losses": 8,
       "ties": 0,
-      "pf": 1220.5,
-      "pa": 1367.9
+      "pf": 1309.9,
+      "pa": 1483.1
     },
     {
       "team_id": 8,
       "owner": "Bobby Lupo",
       "espn_team_name": "Punching Bag",
-      "wins": 1,
+      "wins": 2,
       "losses": 10,
       "ties": 0,
-      "pf": 1209.9,
-      "pa": 1526.2
+      "pf": 1397.1,
+      "pa": 1657.4
     }
   ],
   "transactions": [
+    {
+      "date": "2026-12-02T04:00:37.348000+00:00",
+      "owner": "Justin Eveland",
+      "action": "TRADE_SENT",
+      "player": "Player(Seahawks D/ST)"
+    },
+    {
+      "date": "2026-12-02T04:00:37.348000+00:00",
+      "owner": "Daniel Jimenez",
+      "action": "TRADE_RECEIVED",
+      "player": "Player(Seahawks D/ST)"
+    },
+    {
+      "date": "2026-12-02T02:44:16.921000+00:00",
+      "owner": "Daniel Jimenez",
+      "action": "FA ADDED",
+      "player": "Player(Brian Thomas Jr.)"
+    },
+    {
+      "date": "2026-12-02T02:43:52.531000+00:00",
+      "owner": "Daniel Jimenez",
+      "action": "TRADE_SENT",
+      "player": "Player(Garrett Wilson)"
+    },
+    {
+      "date": "2026-12-02T02:43:52.531000+00:00",
+      "owner": "Nicholas Gargiulo & Kevin Crown",
+      "action": "TRADE_RECEIVED",
+      "player": "Player(Garrett Wilson)"
+    },
+    {
+      "date": "2026-12-02T02:25:38.105000+00:00",
+      "owner": "Daniel Jimenez",
+      "action": "DROPPED",
+      "player": "Player(Brian Thomas Jr.)"
+    },
+    {
+      "date": "2026-12-02T02:25:38.105000+00:00",
+      "owner": "Daniel Jimenez",
+      "action": "FA ADDED",
+      "player": "Player(Garrett Wilson)"
+    },
+    {
+      "date": "2026-12-02T00:31:16.947000+00:00",
+      "owner": "Nicholas Gargiulo & Kevin Crown",
+      "action": "DROPPED",
+      "player": "Player(Garrett Wilson)"
+    },
+    {
+      "date": "2026-12-02T00:24:24.926000+00:00",
+      "owner": "Nicholas Gargiulo & Kevin Crown",
+      "action": "FA ADDED",
+      "player": "Player(Saquon Barkley)"
+    },
+    {
+      "date": "2026-12-02T00:24:18.248000+00:00",
+      "owner": "Nicholas Gargiulo & Kevin Crown",
+      "action": "FA ADDED",
+      "player": "Player(Garrett Wilson)"
+    },
+    {
+      "date": "2026-12-02T00:20:58.742000+00:00",
+      "owner": "Nicholas Gargiulo & Kevin Crown",
+      "action": "DROPPED",
+      "player": "Player(Saquon Barkley)"
+    },
+    {
+      "date": "2026-12-02T00:20:50.808000+00:00",
+      "owner": "Nicholas Gargiulo & Kevin Crown",
+      "action": "DROPPED",
+      "player": "Player(Garrett Wilson)"
+    },
+    {
+      "date": "2026-12-01T13:55:35.955000+00:00",
+      "owner": "Justin Eveland",
+      "action": "DROPPED",
+      "player": "Player(Giants D/ST)"
+    },
+    {
+      "date": "2026-12-01T13:46:07.598000+00:00",
+      "owner": "Al Rucc",
+      "action": "DROPPED",
+      "player": "Player(Kimani Vidal)"
+    },
+    {
+      "date": "2026-12-01T12:03:09.312000+00:00",
+      "owner": "Ryan Cunningham",
+      "action": "DROPPED",
+      "player": "Player(Jauan Jennings)"
+    },
+    {
+      "date": "2026-12-01T12:03:01.140000+00:00",
+      "owner": "Ryan Cunningham",
+      "action": "DROPPED",
+      "player": "Player(Malik Washington)"
+    },
+    {
+      "date": "2026-12-01T11:52:26.773000+00:00",
+      "owner": "Jonathan Lee",
+      "action": "DROPPED",
+      "player": "Player(Deshaun Watson)"
+    },
+    {
+      "date": "2026-12-01T11:15:24.043000+00:00",
+      "owner": "Justin Eveland",
+      "action": "DROPPED",
+      "player": "Player(Baker Mayfield)"
+    },
     {
       "date": "2026-11-30T12:02:13.169000+00:00",
       "owner": "Jonathan Lee",
@@ -477,162 +585,6 @@
       "owner": "ryan grzymala",
       "action": "DROPPED",
       "player": "Player(Keon Coleman)"
-    },
-    {
-      "date": "2026-11-22T02:07:19.870000+00:00",
-      "owner": "ryan grzymala",
-      "action": "FA ADDED",
-      "player": "Player(Keon Coleman)"
-    },
-    {
-      "date": "2026-11-22T02:07:04.144000+00:00",
-      "owner": "ryan grzymala",
-      "action": "DROPPED",
-      "player": "Player(Dontayvion Wicks)"
-    },
-    {
-      "date": "2026-11-20T21:09:20.275000+00:00",
-      "owner": "Justin Eveland",
-      "action": "FA ADDED",
-      "player": "Player(Bam Knight)"
-    },
-    {
-      "date": "2026-11-20T21:09:20.275000+00:00",
-      "owner": "Justin Eveland",
-      "action": "DROPPED",
-      "player": "Player(Corey Kiner)"
-    },
-    {
-      "date": "2026-11-20T18:21:23.775000+00:00",
-      "owner": "Hanew Alhayek",
-      "action": "DROPPED",
-      "player": "Player(Dolphins D/ST)"
-    },
-    {
-      "date": "2026-11-20T18:21:23.775000+00:00",
-      "owner": "Hanew Alhayek",
-      "action": "FA ADDED",
-      "player": "Player(Mike Gesicki)"
-    },
-    {
-      "date": "2026-11-19T22:42:19.405000+00:00",
-      "owner": "Bobby Lupo",
-      "action": "DROPPED",
-      "player": "Player(Omar Cooper Jr.)"
-    },
-    {
-      "date": "2026-11-19T11:00:42.437000+00:00",
-      "owner": "ryan grzymala",
-      "action": "DROPPED",
-      "player": "Player(Malik Washington)"
-    },
-    {
-      "date": "2026-11-19T11:00:42.437000+00:00",
-      "owner": "ryan grzymala",
-      "action": "FA ADDED",
-      "player": "Player(Jacoby Brissett)"
-    },
-    {
-      "date": "2026-11-19T10:58:00.393000+00:00",
-      "owner": "ryan grzymala",
-      "action": "FA ADDED",
-      "player": "Player(Ja'Kobi Lane)"
-    },
-    {
-      "date": "2026-11-19T10:58:00.393000+00:00",
-      "owner": "ryan grzymala",
-      "action": "DROPPED",
-      "player": "Player(Treylon Burks)"
-    },
-    {
-      "date": "2026-11-19T10:57:07.046000+00:00",
-      "owner": "ryan grzymala",
-      "action": "FA ADDED",
-      "player": "Player(Dontayvion Wicks)"
-    },
-    {
-      "date": "2026-11-19T10:56:22.983000+00:00",
-      "owner": "ryan grzymala",
-      "action": "DROPPED",
-      "player": "Player(Dominic Zvada)"
-    },
-    {
-      "date": "2026-11-19T10:56:17.046000+00:00",
-      "owner": "ryan grzymala",
-      "action": "FA ADDED",
-      "player": "Player(Wil Lutz)"
-    },
-    {
-      "date": "2026-11-19T01:23:50.015000+00:00",
-      "owner": "ryan grzymala",
-      "action": "TRADE_SENT",
-      "player": "Player(Kirk Cousins)"
-    },
-    {
-      "date": "2026-11-19T01:23:50.015000+00:00",
-      "owner": "Nicholas Gargiulo & Kevin Crown",
-      "action": "TRADE_RECEIVED",
-      "player": "Player(Kirk Cousins)"
-    },
-    {
-      "date": "2026-11-19T01:23:50.015000+00:00",
-      "owner": "Nicholas Gargiulo & Kevin Crown",
-      "action": "TRADE_SENT",
-      "player": "Player(Kyle Pitts Sr.)"
-    },
-    {
-      "date": "2026-11-19T01:23:50.015000+00:00",
-      "owner": "ryan grzymala",
-      "action": "TRADE_RECEIVED",
-      "player": "Player(Kyle Pitts Sr.)"
-    },
-    {
-      "date": "2026-11-19T01:11:24.721000+00:00",
-      "owner": "ryan grzymala",
-      "action": "DROPPED",
-      "player": "Player(Hunter Henry)"
-    },
-    {
-      "date": "2026-11-19T01:10:44.687000+00:00",
-      "owner": "Justin Eveland",
-      "action": "TRADE_SENT",
-      "player": "Player(DK Metcalf)"
-    },
-    {
-      "date": "2026-11-19T01:10:44.687000+00:00",
-      "owner": "Jonathan Lee",
-      "action": "TRADE_RECEIVED",
-      "player": "Player(DK Metcalf)"
-    },
-    {
-      "date": "2026-11-19T01:10:44.687000+00:00",
-      "owner": "Jonathan Lee",
-      "action": "TRADE_SENT",
-      "player": "Player(Jadarian Price)"
-    },
-    {
-      "date": "2026-11-19T01:10:44.687000+00:00",
-      "owner": "Justin Eveland",
-      "action": "TRADE_RECEIVED",
-      "player": "Player(Jadarian Price)"
-    },
-    {
-      "date": "2026-11-19T00:54:27.949000+00:00",
-      "owner": "Daniel Jimenez",
-      "action": "FA ADDED",
-      "player": "Player(Jets D/ST)"
-    },
-    {
-      "date": "2026-11-18T12:22:06.263000+00:00",
-      "owner": "Jonathan Lee",
-      "action": "DROPPED",
-      "player": "Player(Audric Estime)"
-    },
-    {
-      "date": "2026-11-18T12:22:06.263000+00:00",
-      "owner": "Jonathan Lee",
-      "action": "FA ADDED",
-      "player": "Player(Michael Mayer)"
     }
   ],
   "weekly_scores": [
@@ -1291,7 +1243,7 @@
         {
           "home_team_id": 8,
           "home_owner": "Bobby Lupo",
-          "home_score": 155.4,
+          "home_score": 187.1,
           "away_team_id": 7,
           "away_owner": "Daniel Jimenez",
           "away_score": 131.2,
@@ -1300,16 +1252,16 @@
         {
           "home_team_id": 3,
           "home_owner": "Chris Dietz",
-          "home_score": 78.1,
+          "home_score": 132.0,
           "away_team_id": 13,
           "away_owner": "Hanew Alhayek",
-          "away_score": 136.3,
+          "away_score": 164.5,
           "type": "regular"
         },
         {
           "home_team_id": 6,
           "home_owner": "Nicholas Gargiulo & Kevin Crown",
-          "home_score": 87.0,
+          "home_score": 89.4,
           "away_team_id": 14,
           "away_owner": "Al Rucc",
           "away_score": 115.2,
@@ -1318,7 +1270,7 @@
         {
           "home_team_id": 2,
           "home_owner": "Dan Marinos",
-          "home_score": 123.5,
+          "home_score": 137.2,
           "away_team_id": 9,
           "away_owner": "Jonathan Lee",
           "away_score": 116.0,
