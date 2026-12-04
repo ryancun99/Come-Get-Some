@@ -630,6 +630,34 @@
     .atr-spot-name{font-size:42px;}
   }
   @media (max-width:380px){ .mode-btn{padding:7px 7px; font-size:9.5px; letter-spacing:0.02em;} }
+
+  /* ============ TRADE HISTORY (History tab) ============ */
+  .tl-board{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:6px 40px; margin-top:6px;}
+  .tl-row{display:grid; grid-template-columns:26px minmax(0,160px) minmax(0,1fr) 42px; gap:10px; align-items:center; font-size:14px; color:var(--ink);}
+  .tl-rk{font-family:'JetBrains Mono',monospace; font-size:12px; color:var(--muted);}
+  .tl-bar{height:10px; background:var(--bg-3); border-radius:2px; overflow:hidden;}
+  .tl-bar i{display:block; height:100%; background:var(--amber);}
+  .tl-n{font-family:'JetBrains Mono',monospace; font-weight:600; text-align:right; color:var(--amber-bright);}
+  .tl-sub{font-size:11.5px; color:var(--muted); grid-column:2 / -1; margin-top:-4px;}
+  .tl-years{display:flex; flex-wrap:wrap; gap:6px 16px; margin:22px 0 0; font-size:13px; color:var(--ink-dim);}
+  .tl-years b{color:var(--ink); font-family:'JetBrains Mono',monospace;}
+  .tl-controls{display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin:34px 0 6px;}
+  .tl-controls .year-tabs{margin:0;}
+  .tl-select{font-family:'Manrope',sans-serif; font-size:14px; font-weight:600; background:var(--bg-1); color:var(--ink); border:1px solid var(--line-strong); padding:8px 12px; border-radius:5px; min-height:38px;}
+  .tl-season{margin-top:30px;}
+  .tl-season h3{font-size:clamp(20px,3vw,26px); margin:0 0 4px; color:var(--ink);}
+  .tl-season .tl-meta{font-size:13px; color:var(--muted); margin-bottom:12px;}
+  .tl-note{font-size:13px; color:var(--ink-dim); border-left:2px solid var(--amber); padding:4px 12px; margin:0 0 14px; max-width:760px;}
+  .tl-grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr)); gap:12px;}
+  .tl-deal{background:var(--bg-1); border:1px solid var(--line); border-radius:6px; overflow:hidden;}
+  .tl-deal-h{display:flex; justify-content:space-between; gap:8px; padding:7px 12px; background:var(--bg-2); font-family:'JetBrains Mono',monospace; font-size:11.5px; color:var(--muted);}
+  .tl-side{padding:9px 12px;}
+  .tl-side + .tl-side{border-top:1px solid var(--line);}
+  .tl-who{font-weight:800; font-size:14px; color:var(--amber-bright);}
+  .tl-got{font-size:11px; color:var(--muted); text-transform:uppercase; letter-spacing:.08em; margin:1px 0 3px;}
+  .tl-pl{font-size:14px; color:var(--ink);}
+  .tl-none{font-size:13px; color:var(--muted); font-style:italic;}
+  @media (max-width:760px){ .tl-board{grid-template-columns:minmax(0,1fr);} }
   .view[hidden]{display:none;}
 </style>
 </head>
@@ -651,7 +679,7 @@
       <a href="#origin">Origin</a><a href="#champions">Trophy case</a><a href="#records">Records</a><a href="#h2h">Head-to-head</a><a href="#owners">Owners</a>
     </div>
     <div class="subnav" id="subnav-history" hidden>
-      <a href="#seasons">Seasons</a><a href="#rosters">Rosters</a><a href="#draft-habits">Draft habits</a>
+      <a href="#seasons">Seasons</a><a href="#rosters">Rosters</a><a href="#draft-habits">Draft habits</a><a href="#trades">Trades</a>
     </div>
     <div class="subnav" id="subnav-managers" hidden>
       <a href="#managers-pick" onclick="mgrJump(event,'managers-pick')">Pick a manager</a><a href="#mgr-seasons" onclick="mgrJump(event,'mgr-seasons')">Seasons</a><a href="#mgr-h2h-sec" onclick="mgrJump(event,'mgr-h2h-sec')">Head-to-head</a><a href="#mgr-players" onclick="mgrJump(event,'mgr-players')">Repeat players</a>
@@ -692,7 +720,8 @@
 
   <section class="block" id="seasons"><div class="wrap" id="seasons-content"></div></section>
   <section class="block" id="rosters"><div class="wrap" id="rosters-content"></div></section>
-  <section class="block" id="draft-habits" style="border-bottom:none;"><div class="wrap" id="draft-habits-content"></div></section>
+  <section class="block" id="draft-habits"><div class="wrap" id="draft-habits-content"></div></section>
+  <section class="block" id="trades" style="border-bottom:none;"><div class="wrap" id="trades-content"></div></section>
 </section>
 
 <section id="view-managers" class="view" hidden>
@@ -2366,6 +2395,89 @@ function renderRankings(){
   renderAtrMethod();
 }
 
+
+/* ============ TRADE HISTORY (History tab) ============
+   counts: ESPN's per-season trade counter, keyed by ESPN team_id (owners resolved via TEAM_OWNERS).
+   deals: [year, week-or-date, teamA, playersA received, teamB, playersB received].
+   2018-2025 deals were rebuilt from ESPN weekly rosters; 2026 is ESPN's own trade log. */
+const TRADE_LOG = {"counts":{"2015":{"1":6,"2":6,"3":3,"4":3,"5":4,"6":4,"7":7,"8":1,"9":3,"10":5},"2016":{"1":4,"2":4,"3":0,"4":4,"5":3,"6":1,"7":5,"8":1,"9":1,"10":4,"11":3,"12":8},"2017":{"1":5,"2":3,"3":2,"5":9,"6":5,"7":1,"8":0,"9":0,"10":3,"12":4,"13":3,"14":3},"2018":{"1":1,"2":1,"3":5,"5":13,"6":0,"7":7,"8":1,"9":1,"10":7,"12":6,"13":2,"14":10},"2019":{"1":2,"2":0,"3":1,"5":3,"6":0,"7":4,"8":5,"9":2,"10":2,"12":4,"13":3,"14":4},"2020":{"1":0,"2":1,"3":5,"5":4,"6":2,"7":9,"8":6,"9":5,"10":2,"12":3,"13":0,"14":3},"2021":{"1":1,"2":0,"3":1,"5":0,"6":0,"7":2,"8":1,"9":3,"10":0,"12":1,"13":2,"14":1},"2022":{"1":3,"2":0,"3":2,"5":2,"6":2,"7":2,"8":5,"9":3,"10":2,"12":1,"13":1,"14":3},"2023":{"1":1,"2":1,"3":3,"5":0,"6":0,"7":5,"8":5,"9":5,"10":4,"12":5,"13":3,"14":4},"2024":{"1":1,"2":0,"3":1,"5":0,"6":4,"7":2,"8":1,"9":3,"10":1,"12":1,"13":3,"14":3},"2025":{"1":1,"2":2,"3":0,"5":3,"6":1,"7":2,"8":0,"9":1,"10":0,"12":1,"13":4,"14":3},"2026":{"1":0,"2":0,"3":0,"5":3,"6":2,"7":4,"8":0,"9":2,"10":1,"12":3,"13":1,"14":4}},"deals":[[2018,"4",1,["Eric Ebron"],12,["Ravens D/ST"]],[2018,"4",5,["Javorius Allen","Chris Godwin"],12,["Sony Michel"]],[2018,"5",7,["Evan Engram"],14,["Jordy Nelson"]],[2018,"5",5,["Julio Jones","Austin Ekeler"],13,["Mohamed Sanu","Brandin Cooks"]],[2018,"6",9,["Jordy Nelson","Isaiah Crowell"],14,["Calvin Ridley"]],[2018,"7",7,["Willie Snead IV"],10,["O.J. Howard"]],[2018,"8",10,["Latavius Murray"],14,["Sterling Shepard"]],[2018,"8",7,["O.J. Howard"],10,["Willie Snead IV"]],[2018,"9",2,["Golden Tate","Latavius Murray"],10,["Mark Ingram II","Chris Godwin"]],[2018,"9",3,["Randall Cobb"],5,["Royce Freeman"]],[2018,"9",5,["Kerryon Johnson"],12,["George Kittle"]],[2018,"10",5,["DeSean Jackson"],14,["Greg Olsen"]],[2018,"10",3,["Royce Freeman"],5,["Randall Cobb"]],[2018,"10",3,["DeAndre Hopkins","Nick Chubb"],12,["Alshon Jeffery","Tarik Cohen"]],[2018,"10",5,["George Kittle"],12,["Kerryon Johnson"]],[2018,"11",5,["Greg Olsen"],14,["DeSean Jackson"]],[2018,"11",10,["Aaron Jones"],14,["Andrew Luck"]],[2018,"12",10,["Andrew Luck"],14,["Aaron Jones"]],[2018,"13",5,["Tom Brady"],14,["Greg Olsen","Mike Davis"]],[2018,"13",7,["Antonio Brown"],8,["Alvin Kamara"]],[2018,"13",10,["Aaron Jones"],14,["Andrew Luck"]],[2018,"13",7,["Keenan Allen","Calvin Ridley"],14,["Robert Woods","Tyler Boyd"]],[2018,"13",7,["Austin Ekeler"],13,["Jarvis Landry","Jalen Richard"]],[2018,"13",5,["Sony Michel","Kerryon Johnson"],12,["Michael Thomas"]],[2018,"14",5,["Michael Thomas"],12,["Sony Michel","Kerryon Johnson"]],[2019,"2",5,["Davante Adams","Tyler Boyd","Will Fuller V","Kerryon Johnson"],12,["DeSean Jackson","Mark Ingram II","Chris Thompson","Adam Thielen"]],[2019,"2",10,["Josh Gordon","Derrick Henry"],13,["Jordan Reed","Kenny Golladay","Nick Chubb"]],[2019,"2",7,["Mike Evans","Phillip Lindsay"],8,["Le'Veon Bell","Dede Westbrook"]],[2019,"2",5,["Kenyan Drake"],7,["Kareem Hunt"]],[2019,"2",12,["Mark Andrews"],13,["Calvin Ridley"]],[2019,"3",5,["Mark Ingram II"],12,["David Montgomery","Rams D/ST"]],[2019,"3",3,["Mike Evans"],7,["Tyler Lockett","Matt Breida"]],[2019,"3",1,["Dede Westbrook"],8,["Courtland Sutton"]],[2019,"6",8,["Jacoby Brissett","Leonard Fournette"],14,["JuJu Smith-Schuster","Marlon Mack"]],[2019,"6",9,["Kenny Golladay","Royce Freeman"],13,["Austin Ekeler"]],[2019,"7",8,["Sterling Shepard"],14,["Mohamed Sanu Sr.","Jacoby Brissett"]],[2019,"7",1,["Rex Burkhead","Mike Williams"],10,["Carlos Hyde"]],[2019,"10",7,["Aaron Rodgers","Sony Michel"],12,["Stefon Diggs","Matt Breida"]],[2019,"10",9,["Emmanuel Sanders","Marlon Mack"],14,["Robert Woods","James White","Hunter Henry"]],[2019,"11",8,["Marvin Jones Jr.","Hunter Henry"],14,["Sterling Shepard","Courtland Sutton","Miles Sanders"]],[2020,"1",7,["Keenan Allen"],12,["Leonard Fournette"]],[2020,"1",7,["Le'Veon Bell"],9,["Tyler Higbee","Calvin Ridley","Clyde Edwards-Helaire"]],[2020,"1",5,[],7,["Austin Hooper","Marlon Mack","DJ Moore"]],[2020,"1",5,["Ryquell Armstead"],8,[]],[2020,"2",7,["Tarik Cohen","DJ Chark Jr."],8,["DJ Moore","Josh Allen"]],[2020,"3",8,["David Montgomery"],14,[]],[2020,"6",8,["Davante Adams"],14,["Kenyan Drake","DJ Moore"]],[2020,"7",3,["Chase Edmonds","Christian Kirk"],7,["James White","Rams D/ST"]],[2020,"7",7,["Kenny Golladay","Jonnu Smith"],8,["Stefon Diggs"]],[2020,"8",9,["Derek Carr"],10,["Devin Singletary"]],[2020,"10",3,["Stefon Diggs","Josh Allen","Hayden Hurst"],8,["Aaron Rodgers","Adam Thielen"]],[2020,"10",3,["Ryan Succop","Keenan Allen"],7,["Mason Crosby","Travis Kelce","Chase Edmonds"]],[2020,"10",10,["Emmanuel Sanders","DeAndre Hopkins","Josh Jacobs","Antonio Gibson"],12,["Tyler Lockett","Derrick Henry","Austin Ekeler"]],[2020,"10",6,["Eric Ebron","Damien Harris"],9,["Brandin Cooks"]],[2020,"10",5,["Noah Fant"],12,["DeVante Parker"]],[2020,"11",5,["Calvin Ridley","Clyde Edwards-Helaire"],9,["Julio Jones","Nyheim Hines","Noah Fant"]],[2020,"11",3,["Zack Moss"],14,["Ryan Tannehill"]],[2020,"11",2,["Amari Cooper"],6,["Deshaun Watson"]],[2020,"12",3,[],7,["Derek Carr"]],[2020,"13",7,["Ben Roethlisberger","Jakobi Meyers"],9,["Tom Brady"]],[2021,"1",7,["Stefon Diggs","Jonnu Smith","Michael Carter"],9,["Travis Kelce","JuJu Smith-Schuster"]],[2021,"1",1,[],3,["Devin Singletary"]],[2021,"3",7,["Logan Thomas","Tyler Lockett"],9,["Calvin Ridley"]],[2021,"10",9,["Odell Beckham Jr.","Justin Jefferson","Pat Freiermuth"],14,["Travis Kelce","Michael Pittman Jr."]],[2021,"10",12,["Christian McCaffrey","Darnell Mooney"],13,["Chris Godwin","DK Metcalf"]],[2021,"13",8,["Kenny Golladay"],13,["Kirk Cousins"]],[2022,"3",13,["Chase Edmonds","Marquise Brown"],14,["Alvin Kamara"]],[2022,"4",1,["Allen Robinson II"],3,["Jeff Wilson Jr."]],[2022,"5",10,["Julio Jones","Mike Williams","Rashaad Penny"],14,["Adam Thielen","Jaylen Waddle"]],[2022,"5",1,["Marquez Valdes-Scantling"],10,["Nyheim Hines"]],[2022,"5",1,["Michael Carter"],8,["Allen Lazard","George Pickens"]],[2022,"5",8,["A.J. Brown","Tyler Allgeier"],9,["D'Andre Swift","Drake London"]],[2022,"6",6,["Brandin Cooks","Derrick Henry"],8,["Melvin Gordon III","Tyler Lockett","Miles Sanders"]],[2022,"8",9,["Raheem Mostert","Chris Olave"],12,["D'Andre Swift","Jameson Williams"]],[2022,"10",7,["Hayden Hurst","Garrett Wilson"],9,["Dalton Schultz","Najee Harris"]],[2022,"11",5,["A.J. Brown","Michael Carter"],8,["Gabe Davis","Rhamondre Stevenson"]],[2022,"13",5,["Jamaal Williams","Christian Kirk"],14,["A.J. Brown","Michael Carter"]],[2022,"13",3,["Hayden Hurst"],7,["Donovan Peoples-Jones"]],[2022,"14",6,["JuJu Smith-Schuster"],8,["David Njoku"]],[2023,"2",8,[],9,["Sam LaPorta"]],[2023,"4",12,["David Montgomery","Amon-Ra St. Brown"],14,["Deebo Samuel","Brian Robinson Jr.","George Pickens"]],[2023,"4",10,["Jerome Ford","Zach Charbonnet"],14,["Najee Harris","Jerry Jeudy"]],[2023,"6",13,["Dameon Pierce","Drake London"],14,["DeVonta Smith"]],[2023,"11",3,["Stefon Diggs"],13,["Michael Pittman Jr.","D'Andre Swift"]],[2023,"11",1,["Jahan Dotson","Rashee Rice"],9,["Joshua Dobbs","Rondale Moore"]],[2023,"11",2,["James Cook","Puka Nacua"],8,["Joe Mixon","Diontae Johnson"]],[2023,"11",12,["Dalton Schultz"],14,["David Montgomery"]],[2023,"11",12,["Dameon Pierce"],13,["Kyler Murray"]],[2023,"11",7,["Tee Higgins","Jerome Ford"],10,["Calvin Ridley","Khalil Herbert","Jake Ferguson"]],[2023,"11",7,["Justin Fields","Tank Dell"],8,["Justin Herbert"]],[2023,"13",7,["Ezekiel Elliott","Christian Watson"],9,["Justin Fields","Keaton Mitchell"]],[2024,"3",10,["Rachaad White"],14,["Tank Dell"]],[2024,"5",7,["Jordan Addison","Braelon Allen"],8,["Rico Dowdle","Jaxon Smith-Njigba"]],[2024,"5",9,["A.J. Brown"],13,["DeVonta Smith","Jerome Ford"]],[2024,"7",3,["Tyjae Spears","Zay Flowers"],13,["Christian Kirk","Chuba Hubbard"]],[2024,"10",6,["Geno Smith"],7,["Lions D/ST"]],[2024,"12",1,["DeMario Douglas"],14,["Joshua Palmer"]],[2024,"13",9,["Justin Herbert"],13,["DeAndre Hopkins","Tua Tagovailoa"]],[2024,"14",6,["DJ Moore"],14,["George Kittle"]],[2024,"14",6,["Xavier Worthy"],12,["Michael Pittman Jr."]],[2024,"14",6,["Tyrone Tracy Jr."],9,["Brian Robinson Jr."]],[2025,"1",12,["Kyren Williams"],14,["Marvin Harrison Jr.","RJ Harvey"]],[2025,"5",2,["Jaxon Smith-Njigba"],13,["Cam Skattebo"]],[2025,"7",5,["Khalil Shakir","Bucky Irving"],13,["Davante Adams","Tony Pollard"]],[2025,"7",1,["Chris Olave"],5,["J.K. Dobbins"]],[2025,"10",2,["Ashton Jeanty"],7,["Javonte Williams"]],[2025,"12",5,["Jacoby Brissett"],13,[]],[2025,"12",6,["Justin Jefferson"],13,["A.J. Brown"]],[2025,"13",9,["Aaron Jones Sr.","Rome Odunze"],14,["Ladd McConkey"]],[2025,"13",7,["Kenneth Gainwell","Marvin Harrison Jr."],14,["Javonte Williams"]],[2026,"Oct 14",7,["Rashee Rice","Marvin Harrison Jr.","Brenton Strange"],9,["A.J. Brown","Tre Tucker"]],[2026,"Oct 14",5,["Bijan Robinson","Rashee Rice"],7,["Christian McCaffrey","Zay Flowers"]],[2026,"Oct 20",14,["Breece Hall","Luther Burden III"],13,["Woody Marks","Jalen Coker"]],[2026,"Nov 5",5,["Luther Burden III"],14,["Michael Wilson","Jonah Coleman"]],[2026,"Nov 14",14,["Makai Lemon"],10,["Dylan Sampson"]],[2026,"Nov 18",9,["DK Metcalf"],12,["Jadarian Price"]],[2026,"Nov 18",6,["Kirk Cousins"],5,["Kyle Pitts Sr."]],[2026,"Nov 25",12,["Chris Olave","David Montgomery","Jonah Coleman"],14,["Jaxon Smith-Njigba","Bam Knight"]],[2026,"Dec 1",6,["Garrett Wilson"],7,[]],[2026,"Dec 1",7,["Seahawks D/ST"],12,[]]]};
+const TL_NOTES = {
+  2015: "ESPN kept no rosters or trade logs from this season, so the players in these trades can't be recovered.",
+  2016: "ESPN kept no rosters or trade logs from this season, so the players in these trades can't be recovered.",
+  2017: "ESPN kept no rosters or trade logs from this season, so the players in these trades can't be recovered.",
+  2018: "Partial. Two trades (involving Dietz, Grzymala and Jimenez) left no trace on the weekly rosters, and one Eveland deal shown here may really be waiver moves.",
+  2023: "Partial. Six trades (two each for Dietz, Jimenez, Lupo, Lee, Belli and Eveland) don't show on the weekly rosters, most likely because players were traded and then flipped back or dropped within the same week.",
+  2026: "Straight from ESPN's trade log. The two Dec 1 deadline deals were one-sided on ESPN."
+};
+let TL_YEAR = '2026', TL_MGR = '';
+function tlOwner(y, id){ return mgrDisplay(mgrOwnerOf(y, id) || ('Team ' + id)); }
+function tlTotals(){
+  const tot = {};
+  Object.entries(TRADE_LOG.counts).forEach(([y, m]) => Object.entries(m).forEach(([id, n]) => {
+    const o = tlOwner(+y, id);
+    const r = tot[o] || (tot[o] = {name:o, n:0, seasons:0, best:0, bestYrs:[]});
+    r.n += n; r.seasons++;
+    if (n > r.best){ r.best = n; r.bestYrs = [y]; } else if (n === r.best && n > 0) r.bestYrs.push(y);
+  }));
+  return Object.values(tot).sort((a,b) => b.n - a.n || a.name.localeCompare(b.name));
+}
+function tlPerYear(){
+  const out = {};
+  Object.entries(TRADE_LOG.counts).forEach(([y, m]) => { out[y] = Object.values(m).reduce((s,n) => s + n, 0) / 2; });
+  return out;
+}
+function tlDealHtml(d){
+  const [y, w, a, ga, b, gb] = d;
+  const when = y >= 2026 ? `${esc(w)}, ${y}` : (w === '1' ? 'Preseason' : `Before Week ${esc(w)}`);
+  const side = (id, got) => `<div class="tl-side"><div class="tl-who">${esc(tlOwner(y, id))}</div><div class="tl-got">received</div>${
+    got.length ? got.map(p => `<div class="tl-pl">${esc(p)}</div>`).join('') : '<div class="tl-none">nothing visible on ESPN</div>'}</div>`;
+  return `<article class="tl-deal"><div class="tl-deal-h"><span>${when}</span><span>${y}</span></div>${side(a, ga)}${side(b, gb)}</article>`;
+}
+function renderTradeLogList(){
+  const per = tlPerYear();
+  const years = Object.keys(per).map(Number).sort((a,b) => b - a).filter(y => TL_YEAR === 'all' || y === +TL_YEAR);
+  let shown = 0;
+  const html = years.map(y => {
+    const all = TRADE_LOG.deals.filter(d => d[0] === y);
+    const ds = all.filter(d => !TL_MGR || tlOwner(y, d[2]) === TL_MGR || tlOwner(y, d[4]) === TL_MGR);
+    shown += ds.length;
+    if (TL_MGR && !ds.length) return '';
+    const meta = `${per[y]} trades${y >= 2018 ? ` &middot; ${all.length} with players listed` : ''}`;
+    return `<div class="tl-season"><h3>${y}</h3><div class="tl-meta">${meta}</div>${TL_NOTES[y] ? `<p class="tl-note">${esc(TL_NOTES[y])}</p>` : ''}${
+      ds.length ? `<div class="tl-grid">${ds.map(tlDealHtml).join('')}</div>` : ''}</div>`;
+  }).join('');
+  document.getElementById('tl-list').innerHTML = html || '<p class="panel-blurb">No trades with players listed for this pick.</p>';
+}
+function switchTradeYear(y){
+  TL_YEAR = y;
+  document.querySelectorAll('.tl-tab').forEach(b => b.classList.toggle('active', b.dataset.y === String(y)));
+  renderTradeLogList();
+}
+function renderTradeLog(){
+  const el = document.getElementById('trades-content');
+  if (!el) return;
+  const tot = tlTotals(), per = tlPerYear();
+  const years = Object.keys(per).map(Number).sort((a,b) => a - b);
+  const grand = Object.values(per).reduce((s,n) => s + n, 0);
+  const max = tot[0].n;
+  el.innerHTML = `
+    <div class="section-head">
+      <div class="kicker">Wheeling and dealing</div>
+      <h2>Trade history</h2>
+      <p>${grand} trades across ${years.length} seasons, ${years[0]}&ndash;${years[years.length-1]}. Every completed deal, who made the most, and who got what.</p>
+    </div>
+    <div class="tl-board">${tot.map((r, i) => `<div class="tl-row"><span class="tl-rk">${i + 1}</span><span>${esc(r.name)}</span><span class="tl-bar"><i style="width:${(r.n / max * 100).toFixed(1)}%"></i></span><span class="tl-n">${r.n}</span><span class="tl-sub">${r.seasons} season${r.seasons === 1 ? '' : 's'}${r.best ? ` &middot; most in a year: ${r.best} (${r.bestYrs.join(', ')})` : ''}</span></div>`).join('')}</div>
+    <div class="tl-years">${years.map(y => `<span>${y}: <b>${per[y]}</b></span>`).join('')}</div>
+    <div class="tl-controls">
+      <div class="year-tabs">${['all', ...years.slice().reverse()].map(y => `<button class="year-tab tl-tab${String(y) === TL_YEAR ? ' active' : ''}" data-y="${y}" onclick="switchTradeYear('${y}')">${y === 'all' ? 'All years' : y}</button>`).join('')}</div>
+      <span style="display:flex;gap:8px;align-items:center;margin-left:auto"><label class="tl-sub" for="tl-mgr" style="margin:0">Manager</label>
+      <select id="tl-mgr" class="tl-select" onchange="TL_MGR=this.value; renderTradeLogList();"><option value="">All managers</option>${tot.map(r => `<option>${esc(r.name)}</option>`).join('')}</select></span>
+    </div>
+    <div id="tl-list"></div>
+    <div class="edit-note">Trade counts are ESPN's trade counter for each season. It only counts completed trades, so vetoed deals aren't included. ESPN no longer keeps trade logs for past seasons, so 2018&ndash;2025 deals were rebuilt from its weekly rosters: players who moved straight from one team to another without a waiver or free-agent pickup. "Before Week N" means the player first showed up on his new roster that week. The rebuilt deals match ESPN's counter for every manager in 2019&ndash;2022, 2024 and 2025. Nothing listed for 2015&ndash;2017 because ESPN kept only the counts.</div>`;
+  renderTradeLogList();
+}
+
 /* ============ INIT ============ */
 document.addEventListener('DOMContentLoaded', function(){
   try { prepareHistoricalH2H(); } catch (e) { console.error('Historical H2H prep failed', e); }
@@ -2379,6 +2491,7 @@ document.addEventListener('DOMContentLoaded', function(){
   try { renderRankings(); } catch (e) { console.error('All-Time Rankings failed to render', e); }
   renderRosters();
   renderDraftHabits();
+  try { renderTradeLog(); } catch (e) { console.error('Trade history failed to render', e); }
   renderDraft();
   renderScoreboardLive((MATCHUPS.years['2026'] && MATCHUPS.years['2026'].weeks) || []);
   renderLiveShells();
