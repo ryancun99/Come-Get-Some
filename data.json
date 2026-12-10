@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T22:10:09.525738+00:00",
+  "generated_at": "2026-12-10T01:13:25.619366+00:00",
   "current_week": 14,
   "standings": [
     {
@@ -124,6 +124,126 @@
     }
   ],
   "transactions": [
+    {
+      "date": "2026-12-09T23:50:56.546000+00:00",
+      "owner": "Hanew Alhayek",
+      "action": "DROPPED",
+      "player": "Player(Adonai Mitchell)"
+    },
+    {
+      "date": "2026-12-09T23:50:56.546000+00:00",
+      "owner": "Hanew Alhayek",
+      "action": "FA ADDED",
+      "player": "Player(Joe Mixon)"
+    },
+    {
+      "date": "2026-12-09T21:27:43.117000+00:00",
+      "owner": "Daniel Jimenez",
+      "action": "DROPPED",
+      "player": "Player(Tyreek Hill)"
+    },
+    {
+      "date": "2026-12-09T16:26:33.662000+00:00",
+      "owner": "Bobby Lupo",
+      "action": "FA ADDED",
+      "player": "Player(Dallas Goedert)"
+    },
+    {
+      "date": "2026-12-09T16:26:24.481000+00:00",
+      "owner": "Bobby Lupo",
+      "action": "DROPPED",
+      "player": "Player(Darius Cooper)"
+    },
+    {
+      "date": "2026-12-09T16:25:42.874000+00:00",
+      "owner": "Bobby Lupo",
+      "action": "FA ADDED",
+      "player": "Player(Raiders D/ST)"
+    },
+    {
+      "date": "2026-12-09T16:24:45.109000+00:00",
+      "owner": "Bobby Lupo",
+      "action": "DROPPED",
+      "player": "Player(Elic Ayomanor)"
+    },
+    {
+      "date": "2026-12-09T15:27:26.622000+00:00",
+      "owner": "Daniel Jimenez",
+      "action": "DROPPED",
+      "player": "Player(Commanders D/ST)"
+    },
+    {
+      "date": "2026-12-09T13:46:42.772000+00:00",
+      "owner": "Al Rucc",
+      "action": "FA ADDED",
+      "player": "Player(Harrison Wallace III)"
+    },
+    {
+      "date": "2026-12-09T13:46:42.772000+00:00",
+      "owner": "Al Rucc",
+      "action": "DROPPED",
+      "player": "Player(Will Shipley)"
+    },
+    {
+      "date": "2026-12-09T12:16:31.779000+00:00",
+      "owner": "Jonathan Lee",
+      "action": "DROPPED",
+      "player": "Player(Mike Gesicki)"
+    },
+    {
+      "date": "2026-12-09T12:16:31.779000+00:00",
+      "owner": "Jonathan Lee",
+      "action": "FA ADDED",
+      "player": "Player(Cade Otton)"
+    },
+    {
+      "date": "2026-12-09T12:12:17.345000+00:00",
+      "owner": "Jonathan Lee",
+      "action": "FA ADDED",
+      "player": "Player(Sione Vaki)"
+    },
+    {
+      "date": "2026-12-09T12:12:17.345000+00:00",
+      "owner": "Jonathan Lee",
+      "action": "DROPPED",
+      "player": "Player(Hunter Henry)"
+    },
+    {
+      "date": "2026-12-09T09:08:31.713000+00:00",
+      "owner": "Chris Dietz",
+      "action": "DROPPED",
+      "player": "Player(Dominic Zvada)"
+    },
+    {
+      "date": "2026-12-09T09:08:31.713000+00:00",
+      "owner": "Chris Dietz",
+      "action": "WAIVER ADDED",
+      "player": "Player(Jake Bates)"
+    },
+    {
+      "date": "2026-12-09T09:08:31.713000+00:00",
+      "owner": "Al Rucc",
+      "action": "WAIVER ADDED",
+      "player": "Player(Shedeur Sanders)"
+    },
+    {
+      "date": "2026-12-09T09:08:31.713000+00:00",
+      "owner": "Jonathan Lee",
+      "action": "WAIVER ADDED",
+      "player": "Player(Pat Bryant)"
+    },
+    {
+      "date": "2026-12-09T09:08:31.713000+00:00",
+      "owner": "Hanew Alhayek",
+      "action": "DROPPED",
+      "player": "Player(Cairo Santos)"
+    },
+    {
+      "date": "2026-12-09T09:08:31.713000+00:00",
+      "owner": "Hanew Alhayek",
+      "action": "WAIVER ADDED",
+      "player": "Player(Michael Mayer)"
+    },
     {
       "date": "2026-12-08T14:06:21.775000+00:00",
       "owner": "Al Rucc",
@@ -453,114 +573,6 @@
       "owner": "Al Rucc",
       "action": "WAIVER ADDED",
       "player": "Player(Eagles D/ST)"
-    },
-    {
-      "date": "2026-12-02T09:04:56.777000+00:00",
-      "owner": "Justin Eveland",
-      "action": "WAIVER ADDED",
-      "player": "Player(Cam Ward)"
-    },
-    {
-      "date": "2026-12-02T09:04:56.777000+00:00",
-      "owner": "Hanew Alhayek",
-      "action": "WAIVER ADDED",
-      "player": "Player(Sam Darnold)"
-    },
-    {
-      "date": "2026-12-02T09:04:56.777000+00:00",
-      "owner": "Hanew Alhayek",
-      "action": "DROPPED",
-      "player": "Player(Mack Hollins)"
-    },
-    {
-      "date": "2026-12-02T04:00:37.348000+00:00",
-      "owner": "Justin Eveland",
-      "action": "TRADE_SENT",
-      "player": "Player(Seahawks D/ST)"
-    },
-    {
-      "date": "2026-12-02T04:00:37.348000+00:00",
-      "owner": "Daniel Jimenez",
-      "action": "TRADE_RECEIVED",
-      "player": "Player(Seahawks D/ST)"
-    },
-    {
-      "date": "2026-12-02T02:44:16.921000+00:00",
-      "owner": "Daniel Jimenez",
-      "action": "FA ADDED",
-      "player": "Player(Brian Thomas Jr.)"
-    },
-    {
-      "date": "2026-12-02T02:43:52.531000+00:00",
-      "owner": "Daniel Jimenez",
-      "action": "TRADE_SENT",
-      "player": "Player(Garrett Wilson)"
-    },
-    {
-      "date": "2026-12-02T02:43:52.531000+00:00",
-      "owner": "Nicholas Gargiulo & Kevin Crown",
-      "action": "TRADE_RECEIVED",
-      "player": "Player(Garrett Wilson)"
-    },
-    {
-      "date": "2026-12-02T02:25:38.105000+00:00",
-      "owner": "Daniel Jimenez",
-      "action": "DROPPED",
-      "player": "Player(Brian Thomas Jr.)"
-    },
-    {
-      "date": "2026-12-02T02:25:38.105000+00:00",
-      "owner": "Daniel Jimenez",
-      "action": "FA ADDED",
-      "player": "Player(Garrett Wilson)"
-    },
-    {
-      "date": "2026-12-02T00:31:16.947000+00:00",
-      "owner": "Nicholas Gargiulo & Kevin Crown",
-      "action": "DROPPED",
-      "player": "Player(Garrett Wilson)"
-    },
-    {
-      "date": "2026-12-02T00:24:24.926000+00:00",
-      "owner": "Nicholas Gargiulo & Kevin Crown",
-      "action": "FA ADDED",
-      "player": "Player(Saquon Barkley)"
-    },
-    {
-      "date": "2026-12-02T00:24:18.248000+00:00",
-      "owner": "Nicholas Gargiulo & Kevin Crown",
-      "action": "FA ADDED",
-      "player": "Player(Garrett Wilson)"
-    },
-    {
-      "date": "2026-12-02T00:20:58.742000+00:00",
-      "owner": "Nicholas Gargiulo & Kevin Crown",
-      "action": "DROPPED",
-      "player": "Player(Saquon Barkley)"
-    },
-    {
-      "date": "2026-12-02T00:20:50.808000+00:00",
-      "owner": "Nicholas Gargiulo & Kevin Crown",
-      "action": "DROPPED",
-      "player": "Player(Garrett Wilson)"
-    },
-    {
-      "date": "2026-12-01T13:55:35.955000+00:00",
-      "owner": "Justin Eveland",
-      "action": "DROPPED",
-      "player": "Player(Giants D/ST)"
-    },
-    {
-      "date": "2026-12-01T13:46:07.598000+00:00",
-      "owner": "Al Rucc",
-      "action": "DROPPED",
-      "player": "Player(Kimani Vidal)"
-    },
-    {
-      "date": "2026-12-01T12:03:09.312000+00:00",
-      "owner": "Ryan Cunningham",
-      "action": "DROPPED",
-      "player": "Player(Jauan Jennings)"
     }
   ],
   "weekly_scores": [
