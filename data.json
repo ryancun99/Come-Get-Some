@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T01:13:25.619366+00:00",
+  "generated_at": "2026-12-11T04:01:42.054052+00:00",
   "current_week": 14,
   "standings": [
     {
@@ -124,6 +124,72 @@
     }
   ],
   "transactions": [
+    {
+      "date": "2026-12-11T03:13:14.454000+00:00",
+      "owner": "Justin Eveland",
+      "action": "FA ADDED",
+      "player": "Player(Ameer Abdullah)"
+    },
+    {
+      "date": "2026-12-11T03:06:47.425000+00:00",
+      "owner": "Justin Eveland",
+      "action": "DROPPED",
+      "player": "Player(Sean Tucker)"
+    },
+    {
+      "date": "2026-12-11T03:06:41.410000+00:00",
+      "owner": "Justin Eveland",
+      "action": "DROPPED",
+      "player": "Player(David Montgomery)"
+    },
+    {
+      "date": "2026-12-10T23:49:10.832000+00:00",
+      "owner": "Ryan Cunningham",
+      "action": "DROPPED",
+      "player": "Player(Emanuel Wilson)"
+    },
+    {
+      "date": "2026-12-10T23:49:10.832000+00:00",
+      "owner": "Ryan Cunningham",
+      "action": "FA ADDED",
+      "player": "Player(Mack Hollins)"
+    },
+    {
+      "date": "2026-12-10T23:48:01.196000+00:00",
+      "owner": "Ryan Cunningham",
+      "action": "FA ADDED",
+      "player": "Player(Jaylen Wright)"
+    },
+    {
+      "date": "2026-12-10T23:48:01.196000+00:00",
+      "owner": "Ryan Cunningham",
+      "action": "DROPPED",
+      "player": "Player(Cooper Kupp)"
+    },
+    {
+      "date": "2026-12-10T12:44:37.117000+00:00",
+      "owner": "ryan grzymala",
+      "action": "DROPPED",
+      "player": "Player(Joey Slye)"
+    },
+    {
+      "date": "2026-12-10T12:44:37.117000+00:00",
+      "owner": "ryan grzymala",
+      "action": "FA ADDED",
+      "player": "Player(Cameron Dicker)"
+    },
+    {
+      "date": "2026-12-10T10:27:00.250000+00:00",
+      "owner": "Hanew Alhayek",
+      "action": "FA ADDED",
+      "player": "Player(Panthers D/ST)"
+    },
+    {
+      "date": "2026-12-10T10:27:00.250000+00:00",
+      "owner": "Hanew Alhayek",
+      "action": "DROPPED",
+      "player": "Player(Lions D/ST)"
+    },
     {
       "date": "2026-12-09T23:50:56.546000+00:00",
       "owner": "Hanew Alhayek",
@@ -507,72 +573,6 @@
       "owner": "Ryan Cunningham",
       "action": "WAIVER ADDED",
       "player": "Player(Cooper Kupp)"
-    },
-    {
-      "date": "2026-12-02T09:04:56.777000+00:00",
-      "owner": "Jonathan Lee",
-      "action": "DROPPED",
-      "player": "Player(Dominic Zvada)"
-    },
-    {
-      "date": "2026-12-02T09:04:56.777000+00:00",
-      "owner": "Jonathan Lee",
-      "action": "WAIVER ADDED",
-      "player": "Player(Andre Szmyt)"
-    },
-    {
-      "date": "2026-12-02T09:04:56.777000+00:00",
-      "owner": "Jonathan Lee",
-      "action": "WAIVER ADDED",
-      "player": "Player(Brandon Aiyuk)"
-    },
-    {
-      "date": "2026-12-02T09:04:56.777000+00:00",
-      "owner": "Jonathan Lee",
-      "action": "DROPPED",
-      "player": "Player(Tre Tucker)"
-    },
-    {
-      "date": "2026-12-02T09:04:56.777000+00:00",
-      "owner": "Al Rucc",
-      "action": "WAIVER ADDED",
-      "player": "Player(Anthony Richardson Sr.)"
-    },
-    {
-      "date": "2026-12-02T09:04:56.777000+00:00",
-      "owner": "Al Rucc",
-      "action": "DROPPED",
-      "player": "Player(Tyler Shough)"
-    },
-    {
-      "date": "2026-12-02T09:04:56.777000+00:00",
-      "owner": "Justin Eveland",
-      "action": "WAIVER ADDED",
-      "player": "Player(Chiefs D/ST)"
-    },
-    {
-      "date": "2026-12-02T09:04:56.777000+00:00",
-      "owner": "Jonathan Lee",
-      "action": "WAIVER ADDED",
-      "player": "Player(Hunter Henry)"
-    },
-    {
-      "date": "2026-12-02T09:04:56.777000+00:00",
-      "owner": "Al Rucc",
-      "action": "WAIVER ADDED",
-      "player": "Player(Will Shipley)"
-    },
-    {
-      "date": "2026-12-02T09:04:56.777000+00:00",
-      "owner": "Al Rucc",
-      "action": "DROPPED",
-      "player": "Player(Bam Knight)"
-    },
-    {
-      "date": "2026-12-02T09:04:56.777000+00:00",
-      "owner": "Al Rucc",
-      "action": "WAIVER ADDED",
-      "player": "Player(Eagles D/ST)"
     }
   ],
   "weekly_scores": [
@@ -1339,6 +1339,65 @@
           "away_team_id": 5,
           "away_owner": "ryan grzymala",
           "away_score": 77.8,
+          "type": "regular"
+        }
+      ]
+    },
+    {
+      "week": 14,
+      "matchups": [
+        {
+          "home_team_id": 8,
+          "home_owner": "Bobby Lupo",
+          "home_score": 0,
+          "away_team_id": 6,
+          "away_owner": "Nicholas Gargiulo & Kevin Crown",
+          "away_score": 4.6,
+          "type": "regular"
+        },
+        {
+          "home_team_id": 2,
+          "home_owner": "Dan Marinos",
+          "home_score": 0,
+          "away_team_id": 3,
+          "away_owner": "Chris Dietz",
+          "away_score": 0,
+          "type": "regular"
+        },
+        {
+          "home_team_id": 1,
+          "home_owner": "Ryan Cunningham",
+          "home_score": 22.3,
+          "away_team_id": 7,
+          "away_owner": "Daniel Jimenez",
+          "away_score": 0,
+          "type": "regular"
+        },
+        {
+          "home_team_id": 12,
+          "home_owner": "Justin Eveland",
+          "home_score": 9.8,
+          "away_team_id": 13,
+          "away_owner": "Hanew Alhayek",
+          "away_score": 0,
+          "type": "regular"
+        },
+        {
+          "home_team_id": 5,
+          "home_owner": "ryan grzymala",
+          "home_score": 0,
+          "away_team_id": 14,
+          "away_owner": "Al Rucc",
+          "away_score": 15.3,
+          "type": "regular"
+        },
+        {
+          "home_team_id": 10,
+          "home_owner": "Dom Belli",
+          "home_score": 0,
+          "away_team_id": 9,
+          "away_owner": "Jonathan Lee",
+          "away_score": 0,
           "type": "regular"
         }
       ]
