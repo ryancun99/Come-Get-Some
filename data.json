@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T04:01:42.054052+00:00",
+  "generated_at": "2026-12-12T03:54:26.534781+00:00",
   "current_week": 14,
   "standings": [
     {
@@ -124,6 +124,30 @@
     }
   ],
   "transactions": [
+    {
+      "date": "2026-12-11T23:17:23.555000+00:00",
+      "owner": "Chris Dietz",
+      "action": "DROPPED",
+      "player": "Player(Juwan Johnson)"
+    },
+    {
+      "date": "2026-12-11T23:17:23.555000+00:00",
+      "owner": "Chris Dietz",
+      "action": "FA ADDED",
+      "player": "Player(Colts D/ST)"
+    },
+    {
+      "date": "2026-12-11T08:34:28.221000+00:00",
+      "owner": "Al Rucc",
+      "action": "DROPPED",
+      "player": "Player(Treylon Burks)"
+    },
+    {
+      "date": "2026-12-11T08:34:28.221000+00:00",
+      "owner": "Al Rucc",
+      "action": "WAIVER ADDED",
+      "player": "Player(Commanders D/ST)"
+    },
     {
       "date": "2026-12-11T03:13:14.454000+00:00",
       "owner": "Justin Eveland",
@@ -561,18 +585,6 @@
       "owner": "Jonathan Lee",
       "action": "DROPPED",
       "player": "Player(Texans D/ST)"
-    },
-    {
-      "date": "2026-12-02T15:16:58.893000+00:00",
-      "owner": "Chris Dietz",
-      "action": "DROPPED",
-      "player": "Player(Jason Myers)"
-    },
-    {
-      "date": "2026-12-02T09:04:56.777000+00:00",
-      "owner": "Ryan Cunningham",
-      "action": "WAIVER ADDED",
-      "player": "Player(Cooper Kupp)"
     }
   ],
   "weekly_scores": [
@@ -1352,7 +1364,7 @@
           "home_score": 0,
           "away_team_id": 6,
           "away_owner": "Nicholas Gargiulo & Kevin Crown",
-          "away_score": 4.6,
+          "away_score": 4.5,
           "type": "regular"
         },
         {
@@ -1367,7 +1379,7 @@
         {
           "home_team_id": 1,
           "home_owner": "Ryan Cunningham",
-          "home_score": 22.3,
+          "home_score": 27.5,
           "away_team_id": 7,
           "away_owner": "Daniel Jimenez",
           "away_score": 0,
