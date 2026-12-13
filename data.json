@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T03:54:26.534781+00:00",
+  "generated_at": "2026-12-13T02:30:07.809956+00:00",
   "current_week": 14,
   "standings": [
     {
@@ -124,6 +124,12 @@
     }
   ],
   "transactions": [
+    {
+      "date": "2026-12-12T15:48:32.078000+00:00",
+      "owner": "Al Rucc",
+      "action": "DROPPED",
+      "player": "Player(Devin Singletary)"
+    },
     {
       "date": "2026-12-11T23:17:23.555000+00:00",
       "owner": "Chris Dietz",
@@ -573,18 +579,6 @@
       "owner": "Chris Dietz",
       "action": "DROPPED",
       "player": "Player(Cameron Dicker)"
-    },
-    {
-      "date": "2026-12-02T20:54:01.812000+00:00",
-      "owner": "Jonathan Lee",
-      "action": "FA ADDED",
-      "player": "Player(J.K. Dobbins)"
-    },
-    {
-      "date": "2026-12-02T20:54:01.812000+00:00",
-      "owner": "Jonathan Lee",
-      "action": "DROPPED",
-      "player": "Player(Texans D/ST)"
     }
   ],
   "weekly_scores": [
