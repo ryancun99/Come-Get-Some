@@ -1,126 +1,126 @@
 {
-  "generated_at": "2026-12-14T02:17:14.133413+00:00",
-  "current_week": 14,
+  "generated_at": "2026-12-15T08:09:31.720174+00:00",
+  "current_week": 15,
   "standings": [
+    {
+      "team_id": 14,
+      "owner": "Al Rucc",
+      "espn_team_name": "This League Sucks Really Bad",
+      "wins": 9,
+      "losses": 5,
+      "ties": 0,
+      "pf": 1889.1,
+      "pa": 1603.2
+    },
+    {
+      "team_id": 3,
+      "owner": "Chris Dietz",
+      "espn_team_name": "Florham Park Dietz",
+      "wins": 8,
+      "losses": 6,
+      "ties": 0,
+      "pf": 1823.6,
+      "pa": 1748.3
+    },
     {
       "team_id": 13,
       "owner": "Hanew Alhayek",
       "espn_team_name": "Almighty Nud",
       "wins": 8,
-      "losses": 5,
+      "losses": 6,
       "ties": 0,
-      "pf": 1712.3,
-      "pa": 1643.3
+      "pf": 1796.6,
+      "pa": 1763.6
     },
     {
-      "team_id": 14,
-      "owner": "Al Rucc",
-      "espn_team_name": "This League Sucks Really Bad",
+      "team_id": 9,
+      "owner": "Jonathan Lee",
+      "espn_team_name": "Amon-Ra Ra Rasputin",
       "wins": 8,
-      "losses": 5,
+      "losses": 6,
       "ties": 0,
-      "pf": 1703.2,
-      "pa": 1511.4
+      "pf": 1787.5,
+      "pa": 1771.9
+    },
+    {
+      "team_id": 7,
+      "owner": "Daniel Jimenez",
+      "espn_team_name": "Robbing downs ",
+      "wins": 8,
+      "losses": 6,
+      "ties": 0,
+      "pf": 1782.1,
+      "pa": 1759.8
     },
     {
       "team_id": 10,
       "owner": "Dom Belli",
       "espn_team_name": "Shoulder Biters",
       "wins": 8,
-      "losses": 5,
+      "losses": 6,
       "ties": 0,
-      "pf": 1636.1,
-      "pa": 1570.2
+      "pf": 1753.5,
+      "pa": 1714.8
     },
     {
       "team_id": 1,
       "owner": "Ryan Cunningham",
       "espn_team_name": "Jerry's World",
       "wins": 7,
-      "losses": 6,
+      "losses": 7,
       "ties": 0,
-      "pf": 1680.3,
-      "pa": 1632.0
-    },
-    {
-      "team_id": 9,
-      "owner": "Jonathan Lee",
-      "espn_team_name": "Amon-Ra Ra Rasputin",
-      "wins": 7,
-      "losses": 6,
-      "ties": 0,
-      "pf": 1642.9,
-      "pa": 1654.5
-    },
-    {
-      "team_id": 7,
-      "owner": "Daniel Jimenez",
-      "espn_team_name": "Robbing downs ",
-      "wins": 7,
-      "losses": 6,
-      "ties": 0,
-      "pf": 1635.9,
-      "pa": 1616.9
+      "pf": 1823.2,
+      "pa": 1778.2
     },
     {
       "team_id": 5,
       "owner": "ryan grzymala",
       "espn_team_name": "Federal Burrow of Investigation",
       "wins": 7,
-      "losses": 6,
+      "losses": 7,
       "ties": 0,
-      "pf": 1632.5,
-      "pa": 1572.4
-    },
-    {
-      "team_id": 3,
-      "owner": "Chris Dietz",
-      "espn_team_name": "Florham Park Dietz",
-      "wins": 7,
-      "losses": 6,
-      "ties": 0,
-      "pf": 1629.0,
-      "pa": 1612.1
+      "pf": 1724.3,
+      "pa": 1758.3
     },
     {
       "team_id": 2,
       "owner": "Dan Marinos",
       "espn_team_name": "Nice Tets",
       "wins": 7,
-      "losses": 6,
+      "losses": 7,
       "ties": 0,
-      "pf": 1514.8,
-      "pa": 1558.6
+      "pf": 1651.0,
+      "pa": 1753.2
     },
     {
       "team_id": 12,
       "owner": "Justin Eveland",
       "espn_team_name": "I Like It Sloppy",
-      "wins": 5,
+      "wins": 6,
       "losses": 8,
       "ties": 0,
-      "pf": 1569.0,
-      "pa": 1570.5
+      "pf": 1689.4,
+      "pa": 1654.8
     },
     {
       "team_id": 6,
       "owner": "Nicholas Gargiulo & Kevin Crown",
       "espn_team_name": "Hammer",
       "wins": 5,
-      "losses": 8,
+      "losses": 9,
       "ties": 0,
-      "pf": 1460.6,
-      "pa": 1605.9
+      "pf": 1514.8,
+      "pa": 1710.7
     },
     {
       "team_id": 8,
       "owner": "Bobby Lupo",
       "espn_team_name": "Punching Bag",
-      "wins": 2,
+      "wins": 3,
       "losses": 11,
       "ties": 0,
-      "pf": 1496.4,
-      "pa": 1765.4
+      "pf": 1601.2,
+      "pa": 1819.5
     }
   ],
   "transactions": [
@@ -1352,16 +1352,16 @@
           "home_score": 104.8,
           "away_team_id": 6,
           "away_owner": "Nicholas Gargiulo & Kevin Crown",
-          "away_score": 30.3,
+          "away_score": 54.1,
           "type": "regular"
         },
         {
           "home_team_id": 2,
           "home_owner": "Dan Marinos",
-          "home_score": 117.8,
+          "home_score": 136.3,
           "away_team_id": 3,
           "away_owner": "Chris Dietz",
-          "away_score": 125.6,
+          "away_score": 194.6,
           "type": "regular"
         },
         {
@@ -1370,7 +1370,7 @@
           "home_score": 142.9,
           "away_team_id": 7,
           "away_owner": "Daniel Jimenez",
-          "away_score": 82.2,
+          "away_score": 146.2,
           "type": "regular"
         },
         {
@@ -1379,13 +1379,13 @@
           "home_score": 120.3,
           "away_team_id": 13,
           "away_owner": "Hanew Alhayek",
-          "away_score": 74.9,
+          "away_score": 84.3,
           "type": "regular"
         },
         {
           "home_team_id": 5,
           "home_owner": "ryan grzymala",
-          "home_score": 84.1,
+          "home_score": 91.8,
           "away_team_id": 14,
           "away_owner": "Al Rucc",
           "away_score": 185.8,
@@ -1394,11 +1394,70 @@
         {
           "home_team_id": 10,
           "home_owner": "Dom Belli",
-          "home_score": 103.4,
+          "home_score": 117.4,
           "away_team_id": 9,
           "away_owner": "Jonathan Lee",
-          "away_score": 119.2,
+          "away_score": 144.6,
           "type": "regular"
+        }
+      ]
+    },
+    {
+      "week": 15,
+      "matchups": [
+        {
+          "home_team_id": 14,
+          "home_owner": "Al Rucc",
+          "home_score": 1.0,
+          "away_team_id": 5,
+          "away_owner": "ryan grzymala",
+          "away_score": 0,
+          "type": "playoff"
+        },
+        {
+          "home_team_id": 9,
+          "home_owner": "Jonathan Lee",
+          "home_score": 1.0,
+          "away_team_id": 7,
+          "away_owner": "Daniel Jimenez",
+          "away_score": 0,
+          "type": "playoff"
+        },
+        {
+          "home_team_id": 13,
+          "home_owner": "Hanew Alhayek",
+          "home_score": 1.0,
+          "away_team_id": 10,
+          "away_owner": "Dom Belli",
+          "away_score": 0,
+          "type": "playoff"
+        },
+        {
+          "home_team_id": 3,
+          "home_owner": "Chris Dietz",
+          "home_score": 1.0,
+          "away_team_id": 1,
+          "away_owner": "Ryan Cunningham",
+          "away_score": 0,
+          "type": "playoff"
+        },
+        {
+          "home_team_id": 2,
+          "home_owner": "Dan Marinos",
+          "home_score": 1.0,
+          "away_team_id": 12,
+          "away_owner": "Justin Eveland",
+          "away_score": 0,
+          "type": "consolation"
+        },
+        {
+          "home_team_id": 6,
+          "home_owner": "Nicholas Gargiulo & Kevin Crown",
+          "home_score": 1.0,
+          "away_team_id": 8,
+          "away_owner": "Bobby Lupo",
+          "away_score": 0,
+          "type": "consolation"
         }
       ]
     }
