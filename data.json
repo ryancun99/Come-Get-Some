@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T04:54:36.886337+00:00",
+  "generated_at": "2026-12-16T20:07:02.558038+00:00",
   "current_week": 15,
   "standings": [
     {
@@ -124,6 +124,120 @@
     }
   ],
   "transactions": [
+    {
+      "date": "2026-12-16T14:36:28.242000+00:00",
+      "owner": "Bobby Lupo",
+      "action": "FA ADDED",
+      "player": "Player(Andre Szmyt)"
+    },
+    {
+      "date": "2026-12-16T14:36:28.242000+00:00",
+      "owner": "Bobby Lupo",
+      "action": "DROPPED",
+      "player": "Player(Chase McLaughlin)"
+    },
+    {
+      "date": "2026-12-16T14:33:00.780000+00:00",
+      "owner": "Bobby Lupo",
+      "action": "FA ADDED",
+      "player": "Player(Jonathon Brooks)"
+    },
+    {
+      "date": "2026-12-16T14:32:47.389000+00:00",
+      "owner": "Bobby Lupo",
+      "action": "FA ADDED",
+      "player": "Player(Josh Williams)"
+    },
+    {
+      "date": "2026-12-16T14:31:04.896000+00:00",
+      "owner": "Justin Eveland",
+      "action": "FA ADDED",
+      "player": "Player(Raheim Sanders)"
+    },
+    {
+      "date": "2026-12-16T14:23:19.218000+00:00",
+      "owner": "Hanew Alhayek",
+      "action": "DROPPED",
+      "player": "Player(Joe Mixon)"
+    },
+    {
+      "date": "2026-12-16T14:23:19.218000+00:00",
+      "owner": "Hanew Alhayek",
+      "action": "FA ADDED",
+      "player": "Player(Sam Darnold)"
+    },
+    {
+      "date": "2026-12-16T14:22:46.654000+00:00",
+      "owner": "Hanew Alhayek",
+      "action": "FA ADDED",
+      "player": "Player(Kalif Raymond)"
+    },
+    {
+      "date": "2026-12-16T14:22:46.654000+00:00",
+      "owner": "Hanew Alhayek",
+      "action": "DROPPED",
+      "player": "Player(Joe Milton III)"
+    },
+    {
+      "date": "2026-12-16T13:04:01.723000+00:00",
+      "owner": "Ryan Cunningham",
+      "action": "FA ADDED",
+      "player": "Player(Anthony Richardson Sr.)"
+    },
+    {
+      "date": "2026-12-16T12:02:28.721000+00:00",
+      "owner": "Jonathan Lee",
+      "action": "DROPPED",
+      "player": "Player(Brandon Aiyuk)"
+    },
+    {
+      "date": "2026-12-16T12:02:28.721000+00:00",
+      "owner": "Jonathan Lee",
+      "action": "FA ADDED",
+      "player": "Player(Matt Gay)"
+    },
+    {
+      "date": "2026-12-16T11:59:50.484000+00:00",
+      "owner": "Hanew Alhayek",
+      "action": "FA ADDED",
+      "player": "Player(Giants D/ST)"
+    },
+    {
+      "date": "2026-12-16T11:59:50.484000+00:00",
+      "owner": "Hanew Alhayek",
+      "action": "DROPPED",
+      "player": "Player(Panthers D/ST)"
+    },
+    {
+      "date": "2026-12-16T08:47:23.627000+00:00",
+      "owner": "ryan grzymala",
+      "action": "WAIVER ADDED",
+      "player": "Player(Justin Tucker)"
+    },
+    {
+      "date": "2026-12-16T08:47:23.627000+00:00",
+      "owner": "Chris Dietz",
+      "action": "WAIVER ADDED",
+      "player": "Player(Jets D/ST)"
+    },
+    {
+      "date": "2026-12-16T08:47:23.627000+00:00",
+      "owner": "Chris Dietz",
+      "action": "DROPPED",
+      "player": "Player(Bills D/ST)"
+    },
+    {
+      "date": "2026-12-16T08:47:23.627000+00:00",
+      "owner": "Daniel Jimenez",
+      "action": "WAIVER ADDED",
+      "player": "Player(Sean Tucker)"
+    },
+    {
+      "date": "2026-12-16T08:47:23.627000+00:00",
+      "owner": "Daniel Jimenez",
+      "action": "DROPPED",
+      "player": "Player(Devaughn Vele)"
+    },
     {
       "date": "2026-12-16T03:32:14.937000+00:00",
       "owner": "Justin Eveland",
@@ -435,114 +549,6 @@
       "owner": "Jonathan Lee",
       "action": "FA ADDED",
       "player": "Player(Spencer Shrader)"
-    },
-    {
-      "date": "2026-12-06T14:01:29.405000+00:00",
-      "owner": "Ryan Cunningham",
-      "action": "DROPPED",
-      "player": "Player(Baker Mayfield)"
-    },
-    {
-      "date": "2026-12-06T14:01:29.405000+00:00",
-      "owner": "Ryan Cunningham",
-      "action": "FA ADDED",
-      "player": "Player(Emanuel Wilson)"
-    },
-    {
-      "date": "2026-12-06T03:27:26.167000+00:00",
-      "owner": "ryan grzymala",
-      "action": "FA ADDED",
-      "player": "Player(Greg Dulcich)"
-    },
-    {
-      "date": "2026-12-06T03:27:26.167000+00:00",
-      "owner": "ryan grzymala",
-      "action": "DROPPED",
-      "player": "Player(Sam Roush)"
-    },
-    {
-      "date": "2026-12-05T20:37:46.121000+00:00",
-      "owner": "Justin Eveland",
-      "action": "FA ADDED",
-      "player": "Player(Texans D/ST)"
-    },
-    {
-      "date": "2026-12-05T20:33:32.530000+00:00",
-      "owner": "Justin Eveland",
-      "action": "DROPPED",
-      "player": "Player(Jadarian Price)"
-    },
-    {
-      "date": "2026-12-05T15:41:21.476000+00:00",
-      "owner": "Jonathan Lee",
-      "action": "DROPPED",
-      "player": "Player(Andre Szmyt)"
-    },
-    {
-      "date": "2026-12-05T15:41:21.476000+00:00",
-      "owner": "Jonathan Lee",
-      "action": "FA ADDED",
-      "player": "Player(Jake Elliott)"
-    },
-    {
-      "date": "2026-12-05T15:38:43.307000+00:00",
-      "owner": "Bobby Lupo",
-      "action": "FA ADDED",
-      "player": "Player(Darius Cooper)"
-    },
-    {
-      "date": "2026-12-05T15:38:43.047000+00:00",
-      "owner": "Justin Eveland",
-      "action": "FA ADDED",
-      "player": "Player(Sean Tucker)"
-    },
-    {
-      "date": "2026-12-05T15:38:38.005000+00:00",
-      "owner": "Justin Eveland",
-      "action": "DROPPED",
-      "player": "Player(Rashid Shaheed)"
-    },
-    {
-      "date": "2026-12-05T15:37:20.994000+00:00",
-      "owner": "Justin Eveland",
-      "action": "FA ADDED",
-      "player": "Player(Rashid Shaheed)"
-    },
-    {
-      "date": "2026-12-05T14:32:12.868000+00:00",
-      "owner": "Nicholas Gargiulo & Kevin Crown",
-      "action": "FA ADDED",
-      "player": "Player(Cardinals D/ST)"
-    },
-    {
-      "date": "2026-12-05T14:32:12.868000+00:00",
-      "owner": "Nicholas Gargiulo & Kevin Crown",
-      "action": "DROPPED",
-      "player": "Player(Jets D/ST)"
-    },
-    {
-      "date": "2026-12-05T08:29:47.844000+00:00",
-      "owner": "Jonathan Lee",
-      "action": "DROPPED",
-      "player": "Player(Dallas Goedert)"
-    },
-    {
-      "date": "2026-12-05T08:29:47.844000+00:00",
-      "owner": "Jonathan Lee",
-      "action": "WAIVER ADDED",
-      "player": "Player(Mike Gesicki)"
-    },
-    {
-      "date": "2026-12-05T00:20:25.106000+00:00",
-      "owner": "Jonathan Lee",
-      "action": "FA ADDED",
-      "player": "Player(Joe Milton III)"
-    },
-    {
-      "date": "2026-12-05T00:20:25.106000+00:00",
-      "owner": "Jonathan Lee",
-      "action": "DROPPED",
-      "player": "Player(J.K. Dobbins)"
     }
   ],
   "weekly_scores": [
