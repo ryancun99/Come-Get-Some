@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T08:09:31.720174+00:00",
+  "generated_at": "2026-12-16T04:54:36.886337+00:00",
   "current_week": 15,
   "standings": [
     {
@@ -124,6 +124,48 @@
     }
   ],
   "transactions": [
+    {
+      "date": "2026-12-16T03:32:14.937000+00:00",
+      "owner": "Justin Eveland",
+      "action": "DROPPED",
+      "player": "Player(Ameer Abdullah)"
+    },
+    {
+      "date": "2026-12-15T16:27:40.430000+00:00",
+      "owner": "Bobby Lupo",
+      "action": "DROPPED",
+      "player": "Player(Raiders D/ST)"
+    },
+    {
+      "date": "2026-12-15T16:27:25.432000+00:00",
+      "owner": "Bobby Lupo",
+      "action": "DROPPED",
+      "player": "Player(Tucker Kraft)"
+    },
+    {
+      "date": "2026-12-15T12:19:17.715000+00:00",
+      "owner": "Jonathan Lee",
+      "action": "DROPPED",
+      "player": "Player(Omar Cooper Jr.)"
+    },
+    {
+      "date": "2026-12-15T11:56:40.734000+00:00",
+      "owner": "Ryan Cunningham",
+      "action": "DROPPED",
+      "player": "Player(Xavier Worthy)"
+    },
+    {
+      "date": "2026-12-15T10:47:55.027000+00:00",
+      "owner": "ryan grzymala",
+      "action": "DROPPED",
+      "player": "Player(Bears D/ST)"
+    },
+    {
+      "date": "2026-12-15T10:47:40.510000+00:00",
+      "owner": "ryan grzymala",
+      "action": "DROPPED",
+      "player": "Player(Cameron Dicker)"
+    },
     {
       "date": "2026-12-13T12:35:22.736000+00:00",
       "owner": "Hanew Alhayek",
@@ -501,78 +543,6 @@
       "owner": "Jonathan Lee",
       "action": "DROPPED",
       "player": "Player(J.K. Dobbins)"
-    },
-    {
-      "date": "2026-12-04T21:12:24.387000+00:00",
-      "owner": "ryan grzymala",
-      "action": "FA ADDED",
-      "player": "Player(Bears D/ST)"
-    },
-    {
-      "date": "2026-12-04T21:12:24.387000+00:00",
-      "owner": "ryan grzymala",
-      "action": "DROPPED",
-      "player": "Player(Jacoby Brissett)"
-    },
-    {
-      "date": "2026-12-04T21:08:58.221000+00:00",
-      "owner": "ryan grzymala",
-      "action": "FA ADDED",
-      "player": "Player(Sam Roush)"
-    },
-    {
-      "date": "2026-12-04T21:08:58.221000+00:00",
-      "owner": "ryan grzymala",
-      "action": "DROPPED",
-      "player": "Player(Greg Dulcich)"
-    },
-    {
-      "date": "2026-12-04T20:42:21.702000+00:00",
-      "owner": "Al Rucc",
-      "action": "DROPPED",
-      "player": "Player(Anthony Richardson Sr.)"
-    },
-    {
-      "date": "2026-12-04T20:42:21.702000+00:00",
-      "owner": "Al Rucc",
-      "action": "FA ADDED",
-      "player": "Player(Devin Singletary)"
-    },
-    {
-      "date": "2026-12-04T11:09:33.340000+00:00",
-      "owner": "ryan grzymala",
-      "action": "DROPPED",
-      "player": "Player(Chimere Dike)"
-    },
-    {
-      "date": "2026-12-04T11:09:33.340000+00:00",
-      "owner": "ryan grzymala",
-      "action": "FA ADDED",
-      "player": "Player(Greg Dulcich)"
-    },
-    {
-      "date": "2026-12-04T06:04:05.665000+00:00",
-      "owner": "Daniel Jimenez",
-      "action": "FA ADDED",
-      "player": "Player(AJ Barner)"
-    },
-    {
-      "date": "2026-12-03T17:07:19.238000+00:00",
-      "owner": "Ryan Cunningham",
-      "action": "FA ADDED",
-      "player": "Player(Baker Mayfield)"
-    },
-    {
-      "date": "2026-12-03T16:19:38.985000+00:00",
-      "owner": "Hanew Alhayek",
-      "action": "FA ADDED",
-      "player": "Player(Cairo Santos)"
-    },
-    {
-      "date": "2026-12-03T16:19:38.985000+00:00",
-      "owner": "Hanew Alhayek",
-      "action": "DROPPED",
-      "player": "Player(Mike Gesicki)"
     }
   ],
   "weekly_scores": [
@@ -1409,23 +1379,14 @@
           "home_team_id": 14,
           "home_owner": "Al Rucc",
           "home_score": 1.0,
-          "away_team_id": 5,
-          "away_owner": "ryan grzymala",
+          "away_team_id": 13,
+          "away_owner": "Hanew Alhayek",
           "away_score": 0,
           "type": "playoff"
         },
         {
-          "home_team_id": 9,
-          "home_owner": "Jonathan Lee",
-          "home_score": 1.0,
-          "away_team_id": 7,
-          "away_owner": "Daniel Jimenez",
-          "away_score": 0,
-          "type": "playoff"
-        },
-        {
-          "home_team_id": 13,
-          "home_owner": "Hanew Alhayek",
+          "home_team_id": 7,
+          "home_owner": "Daniel Jimenez",
           "home_score": 1.0,
           "away_team_id": 10,
           "away_owner": "Dom Belli",
@@ -1433,8 +1394,8 @@
           "type": "playoff"
         },
         {
-          "home_team_id": 3,
-          "home_owner": "Chris Dietz",
+          "home_team_id": 9,
+          "home_owner": "Jonathan Lee",
           "home_score": 1.0,
           "away_team_id": 1,
           "away_owner": "Ryan Cunningham",
@@ -1442,20 +1403,29 @@
           "type": "playoff"
         },
         {
+          "home_team_id": 3,
+          "home_owner": "Chris Dietz",
+          "home_score": 1.0,
+          "away_team_id": 5,
+          "away_owner": "ryan grzymala",
+          "away_score": 0,
+          "type": "playoff"
+        },
+        {
           "home_team_id": 2,
           "home_owner": "Dan Marinos",
           "home_score": 1.0,
-          "away_team_id": 12,
-          "away_owner": "Justin Eveland",
+          "away_team_id": 8,
+          "away_owner": "Bobby Lupo",
           "away_score": 0,
           "type": "consolation"
         },
         {
-          "home_team_id": 6,
-          "home_owner": "Nicholas Gargiulo & Kevin Crown",
+          "home_team_id": 12,
+          "home_owner": "Justin Eveland",
           "home_score": 1.0,
-          "away_team_id": 8,
-          "away_owner": "Bobby Lupo",
+          "away_team_id": 6,
+          "away_owner": "Nicholas Gargiulo & Kevin Crown",
           "away_score": 0,
           "type": "consolation"
         }
