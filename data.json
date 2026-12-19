@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T16:34:21.229619+00:00",
+  "generated_at": "2026-12-19T15:39:51.171974+00:00",
   "current_week": 15,
   "standings": [
     {
@@ -124,6 +124,12 @@
     }
   ],
   "transactions": [
+    {
+      "date": "2026-12-18T20:55:24.218000+00:00",
+      "owner": "Jonathan Lee",
+      "action": "FA ADDED",
+      "player": "Player(Bills D/ST)"
+    },
     {
       "date": "2026-12-18T00:57:11.045000+00:00",
       "owner": "Nicholas Gargiulo & Kevin Crown",
@@ -543,12 +549,6 @@
       "owner": "ryan grzymala",
       "action": "DROPPED",
       "player": "Player(Greg Dulcich)"
-    },
-    {
-      "date": "2026-12-08T12:05:03.637000+00:00",
-      "owner": "Jonathan Lee",
-      "action": "DROPPED",
-      "player": "Player(Jake Elliott)"
     }
   ],
   "weekly_scores": [
