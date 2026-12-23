@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T17:48:11.959789+00:00",
+  "generated_at": "2026-12-23T17:41:30.314358+00:00",
   "current_week": 16,
   "standings": [
     {
@@ -124,6 +124,90 @@
     }
   ],
   "transactions": [
+    {
+      "date": "2026-12-23T16:38:52.584000+00:00",
+      "owner": "Bobby Lupo",
+      "action": "DROPPED",
+      "player": "Player(Jaguars D/ST)"
+    },
+    {
+      "date": "2026-12-23T16:38:52.584000+00:00",
+      "owner": "Bobby Lupo",
+      "action": "FA ADDED",
+      "player": "Player(Lions D/ST)"
+    },
+    {
+      "date": "2026-12-23T16:38:33.970000+00:00",
+      "owner": "Bobby Lupo",
+      "action": "DROPPED",
+      "player": "Player(Chris Rodriguez Jr.)"
+    },
+    {
+      "date": "2026-12-23T16:38:33.970000+00:00",
+      "owner": "Bobby Lupo",
+      "action": "FA ADDED",
+      "player": "Player(J.K. Dobbins)"
+    },
+    {
+      "date": "2026-12-23T16:36:36.797000+00:00",
+      "owner": "Bobby Lupo",
+      "action": "FA ADDED",
+      "player": "Player(Elic Ayomanor)"
+    },
+    {
+      "date": "2026-12-23T16:36:36.797000+00:00",
+      "owner": "Bobby Lupo",
+      "action": "DROPPED",
+      "player": "Player(DeMario Douglas)"
+    },
+    {
+      "date": "2026-12-23T16:35:00.185000+00:00",
+      "owner": "Jonathan Lee",
+      "action": "FA ADDED",
+      "player": "Player(Saints D/ST)"
+    },
+    {
+      "date": "2026-12-23T16:35:00.185000+00:00",
+      "owner": "Jonathan Lee",
+      "action": "DROPPED",
+      "player": "Player(Buccaneers D/ST)"
+    },
+    {
+      "date": "2026-12-23T12:46:17.976000+00:00",
+      "owner": "Jonathan Lee",
+      "action": "DROPPED",
+      "player": "Player(Cade Otton)"
+    },
+    {
+      "date": "2026-12-23T12:46:17.976000+00:00",
+      "owner": "Jonathan Lee",
+      "action": "FA ADDED",
+      "player": "Player(Isaac TeSlaa)"
+    },
+    {
+      "date": "2026-12-23T09:17:53.788000+00:00",
+      "owner": "Jonathan Lee",
+      "action": "WAIVER ADDED",
+      "player": "Player(Juwan Johnson)"
+    },
+    {
+      "date": "2026-12-23T09:17:53.788000+00:00",
+      "owner": "Daniel Jimenez",
+      "action": "WAIVER ADDED",
+      "player": "Player(Gunnar Helm)"
+    },
+    {
+      "date": "2026-12-23T09:17:53.788000+00:00",
+      "owner": "Daniel Jimenez",
+      "action": "DROPPED",
+      "player": "Player(Brenton Strange)"
+    },
+    {
+      "date": "2026-12-22T23:36:41.721000+00:00",
+      "owner": "Jonathan Lee",
+      "action": "DROPPED",
+      "player": "Player(Sione Vaki)"
+    },
     {
       "date": "2026-12-22T12:15:45.856000+00:00",
       "owner": "Jonathan Lee",
@@ -471,84 +555,6 @@
       "owner": "Bobby Lupo",
       "action": "DROPPED",
       "player": "Player(Elic Ayomanor)"
-    },
-    {
-      "date": "2026-12-09T15:27:26.622000+00:00",
-      "owner": "Daniel Jimenez",
-      "action": "DROPPED",
-      "player": "Player(Commanders D/ST)"
-    },
-    {
-      "date": "2026-12-09T13:46:42.772000+00:00",
-      "owner": "Al Rucc",
-      "action": "FA ADDED",
-      "player": "Player(Harrison Wallace III)"
-    },
-    {
-      "date": "2026-12-09T13:46:42.772000+00:00",
-      "owner": "Al Rucc",
-      "action": "DROPPED",
-      "player": "Player(Will Shipley)"
-    },
-    {
-      "date": "2026-12-09T12:16:31.779000+00:00",
-      "owner": "Jonathan Lee",
-      "action": "DROPPED",
-      "player": "Player(Mike Gesicki)"
-    },
-    {
-      "date": "2026-12-09T12:16:31.779000+00:00",
-      "owner": "Jonathan Lee",
-      "action": "FA ADDED",
-      "player": "Player(Cade Otton)"
-    },
-    {
-      "date": "2026-12-09T12:12:17.345000+00:00",
-      "owner": "Jonathan Lee",
-      "action": "FA ADDED",
-      "player": "Player(Sione Vaki)"
-    },
-    {
-      "date": "2026-12-09T12:12:17.345000+00:00",
-      "owner": "Jonathan Lee",
-      "action": "DROPPED",
-      "player": "Player(Hunter Henry)"
-    },
-    {
-      "date": "2026-12-09T09:08:31.713000+00:00",
-      "owner": "Chris Dietz",
-      "action": "DROPPED",
-      "player": "Player(Dominic Zvada)"
-    },
-    {
-      "date": "2026-12-09T09:08:31.713000+00:00",
-      "owner": "Chris Dietz",
-      "action": "WAIVER ADDED",
-      "player": "Player(Jake Bates)"
-    },
-    {
-      "date": "2026-12-09T09:08:31.713000+00:00",
-      "owner": "Al Rucc",
-      "action": "WAIVER ADDED",
-      "player": "Player(Shedeur Sanders)"
-    },
-    {
-      "date": "2026-12-09T09:08:31.713000+00:00",
-      "owner": "Jonathan Lee",
-      "action": "WAIVER ADDED",
-      "player": "Player(Pat Bryant)"
-    },
-    {
-      "date": "2026-12-09T09:08:31.713000+00:00",
-      "owner": "Hanew Alhayek",
-      "action": "DROPPED",
-      "player": "Player(Cairo Santos)"
-    },
-    {
-      "date": "2026-12-09T09:08:31.713000+00:00",
-      "owner": "Hanew Alhayek",
-      "action": "WAIVER ADDED",
-      "player": "Player(Michael Mayer)"
     }
   ],
   "weekly_scores": [
