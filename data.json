@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T16:44:31.436596+00:00",
+  "generated_at": "2026-12-27T17:13:39.440301+00:00",
   "current_week": 16,
   "standings": [
     {
@@ -124,6 +124,18 @@
     }
   ],
   "transactions": [
+    {
+      "date": "2026-12-26T17:25:33.233000+00:00",
+      "owner": "Bobby Lupo",
+      "action": "DROPPED",
+      "player": "Player(Pat Freiermuth)"
+    },
+    {
+      "date": "2026-12-26T17:25:33.233000+00:00",
+      "owner": "Bobby Lupo",
+      "action": "FA ADDED",
+      "player": "Player(Hunter Henry)"
+    },
     {
       "date": "2026-12-25T22:10:10.444000+00:00",
       "owner": "Nicholas Gargiulo & Kevin Crown",
@@ -501,18 +513,6 @@
       "owner": "Jonathan Lee",
       "action": "FA ADDED",
       "player": "Player(Bills D/ST)"
-    },
-    {
-      "date": "2026-12-18T00:57:11.045000+00:00",
-      "owner": "Nicholas Gargiulo & Kevin Crown",
-      "action": "FA ADDED",
-      "player": "Player(Tommy Tremble)"
-    },
-    {
-      "date": "2026-12-18T00:57:11.045000+00:00",
-      "owner": "Nicholas Gargiulo & Kevin Crown",
-      "action": "DROPPED",
-      "player": "Player(Cardinals D/ST)"
     }
   ],
   "weekly_scores": [
@@ -1416,7 +1416,7 @@
         {
           "home_team_id": 3,
           "home_owner": "Chris Dietz",
-          "home_score": 70.0,
+          "home_score": 77.3,
           "away_team_id": 9,
           "away_owner": "Jonathan Lee",
           "away_score": 59.1,
@@ -1425,7 +1425,7 @@
         {
           "home_team_id": 14,
           "home_owner": "Al Rucc",
-          "home_score": 33.2,
+          "home_score": 57.6,
           "away_team_id": 10,
           "away_owner": "Dom Belli",
           "away_score": 19.0,
@@ -1434,16 +1434,16 @@
         {
           "home_team_id": 1,
           "home_owner": "Ryan Cunningham",
-          "home_score": 1.0,
+          "home_score": 48.4,
           "away_team_id": 5,
           "away_owner": "ryan grzymala",
-          "away_score": 32.8,
+          "away_score": 83.6,
           "type": "consolation"
         },
         {
           "home_team_id": 2,
           "home_owner": "Dan Marinos",
-          "home_score": 18.1,
+          "home_score": 40.3,
           "away_team_id": 6,
           "away_owner": "Nicholas Gargiulo & Kevin Crown",
           "away_score": 0,
@@ -1452,10 +1452,10 @@
         {
           "home_team_id": 12,
           "home_owner": "Justin Eveland",
-          "home_score": 35.5,
+          "home_score": 44.9,
           "away_team_id": 8,
           "away_owner": "Bobby Lupo",
-          "away_score": 7.4,
+          "away_score": 20.9,
           "type": "consolation"
         }
       ]
