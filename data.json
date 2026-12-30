@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T18:26:55.198598+00:00",
+  "generated_at": "2026-12-30T23:11:21.457735+00:00",
   "current_week": 17,
   "standings": [
     {
@@ -124,6 +124,18 @@
     }
   ],
   "transactions": [
+    {
+      "date": "2026-12-30T11:08:28.357000+00:00",
+      "owner": "Jonathan Lee",
+      "action": "FA ADDED",
+      "player": "Player(Audric Estime)"
+    },
+    {
+      "date": "2026-12-29T23:12:11.147000+00:00",
+      "owner": "Jonathan Lee",
+      "action": "DROPPED",
+      "player": "Player(Isaac TeSlaa)"
+    },
     {
       "date": "2026-12-26T17:25:33.233000+00:00",
       "owner": "Bobby Lupo",
@@ -501,18 +513,6 @@
       "owner": "Jonathan Lee",
       "action": "DROPPED",
       "player": "Player(Spencer Shrader)"
-    },
-    {
-      "date": "2026-12-20T16:13:18.079000+00:00",
-      "owner": "Dom Belli",
-      "action": "FA ADDED",
-      "player": "Player(Evan McPherson)"
-    },
-    {
-      "date": "2026-12-18T20:55:24.218000+00:00",
-      "owner": "Jonathan Lee",
-      "action": "FA ADDED",
-      "player": "Player(Bills D/ST)"
     }
   ],
   "weekly_scores": [
