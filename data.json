@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T23:11:21.457735+00:00",
+  "generated_at": "2026-12-31T18:20:30.198348+00:00",
   "current_week": 17,
   "standings": [
     {
@@ -124,6 +124,30 @@
     }
   ],
   "transactions": [
+    {
+      "date": "2026-12-31T16:09:17.612000+00:00",
+      "owner": "Hanew Alhayek",
+      "action": "DROPPED",
+      "player": "Player(Chargers D/ST)"
+    },
+    {
+      "date": "2026-12-31T16:09:17.612000+00:00",
+      "owner": "Hanew Alhayek",
+      "action": "FA ADDED",
+      "player": "Player(Jaguars D/ST)"
+    },
+    {
+      "date": "2026-12-31T03:33:48.399000+00:00",
+      "owner": "Chris Dietz",
+      "action": "DROPPED",
+      "player": "Player(Chris Godwin Jr.)"
+    },
+    {
+      "date": "2026-12-31T03:33:48.399000+00:00",
+      "owner": "Chris Dietz",
+      "action": "FA ADDED",
+      "player": "Player(Wil Lutz)"
+    },
     {
       "date": "2026-12-30T11:08:28.357000+00:00",
       "owner": "Jonathan Lee",
@@ -501,18 +525,6 @@
       "owner": "Daniel Jimenez",
       "action": "DROPPED",
       "player": "Player(Brenton Strange)"
-    },
-    {
-      "date": "2026-12-22T23:36:41.721000+00:00",
-      "owner": "Jonathan Lee",
-      "action": "DROPPED",
-      "player": "Player(Sione Vaki)"
-    },
-    {
-      "date": "2026-12-22T12:15:45.856000+00:00",
-      "owner": "Jonathan Lee",
-      "action": "DROPPED",
-      "player": "Player(Spencer Shrader)"
     }
   ],
   "weekly_scores": [
@@ -1502,16 +1514,16 @@
         {
           "home_team_id": 2,
           "home_owner": "Dan Marinos",
-          "home_score": 1.0,
-          "away_team_id": 12,
-          "away_owner": "Justin Eveland",
+          "home_score": 201.0,
+          "away_team_id": 6,
+          "away_owner": "Nicholas Gargiulo & Kevin Crown",
           "away_score": 0,
           "type": "consolation"
         },
         {
-          "home_team_id": 6,
-          "home_owner": "Nicholas Gargiulo & Kevin Crown",
-          "home_score": 1.0,
+          "home_team_id": 12,
+          "home_owner": "Justin Eveland",
+          "home_score": 201.0,
           "away_team_id": 8,
           "away_owner": "Bobby Lupo",
           "away_score": 0,
