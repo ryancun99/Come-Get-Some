@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T18:40:23.152490+00:00",
+  "generated_at": "2027-01-02T17:13:53.180525+00:00",
   "current_week": 17,
   "standings": [
     {
@@ -124,6 +124,24 @@
     }
   ],
   "transactions": [
+    {
+      "date": "2027-01-01T23:57:49.143000+00:00",
+      "owner": "Dom Belli",
+      "action": "DROPPED",
+      "player": "Player(Corey Kiner)"
+    },
+    {
+      "date": "2027-01-01T21:18:18.588000+00:00",
+      "owner": "Jonathan Lee",
+      "action": "FA ADDED",
+      "player": "Player(Emari Demercado)"
+    },
+    {
+      "date": "2027-01-01T21:18:18.588000+00:00",
+      "owner": "Jonathan Lee",
+      "action": "DROPPED",
+      "player": "Player(Sione Vaki)"
+    },
     {
       "date": "2027-01-01T04:39:50.443000+00:00",
       "owner": "Daniel Jimenez",
@@ -501,30 +519,6 @@
       "owner": "Bobby Lupo",
       "action": "DROPPED",
       "player": "Player(DeMario Douglas)"
-    },
-    {
-      "date": "2026-12-23T16:35:00.185000+00:00",
-      "owner": "Jonathan Lee",
-      "action": "FA ADDED",
-      "player": "Player(Saints D/ST)"
-    },
-    {
-      "date": "2026-12-23T16:35:00.185000+00:00",
-      "owner": "Jonathan Lee",
-      "action": "DROPPED",
-      "player": "Player(Buccaneers D/ST)"
-    },
-    {
-      "date": "2026-12-23T12:46:17.976000+00:00",
-      "owner": "Jonathan Lee",
-      "action": "DROPPED",
-      "player": "Player(Cade Otton)"
-    },
-    {
-      "date": "2026-12-23T12:46:17.976000+00:00",
-      "owner": "Jonathan Lee",
-      "action": "FA ADDED",
-      "player": "Player(Isaac TeSlaa)"
     }
   ],
   "weekly_scores": [
